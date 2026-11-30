@@ -1428,5 +1428,55 @@
     "porque": "Riesgo regulatorio para las gafas inteligentes, la pata de crecimiento; solo en Países Bajos, pero podría sentar precedente",
     "fuente": "Reuters",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-27",
+    "ticker": "GRF",
+    "tipo": "duro",
+    "titular": "Grifols compra los 47 centros de plasma europeos de Biotest por 220 M€",
+    "url": "https://www.grifols.com/en/view-news/-/news/grifols-acquires-biotests-plasma-collection-centers-for-euros-220m-to-streamline-plasma-sourcing-in-europe",
+    "porque": "Refuerza el abastecimiento de plasma (coste y margen); sin salida de caja porque se paga compensando deuda de Biotest; red de 97 centros y suministro a Biotest durante 30 años",
+    "fuente": "Grifols (nota de prensa)",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Bloomberg localiza en Shanghái un rack GB300 NVL72 con chips Blackwell restringidos; Gigabyte dice que era una muestra enviada con licencia a Malasia",
+    "url": "https://www.trendforce.com/news/2026/11/30/news-gigabyte-says-shanghai-gb300-rack-was-malaysian-customer-sample-denies-introducing-alice-huang-to-jensen/",
+    "porque": "Otra prueba en el caso de exportaciones a China, justo antes de las comparecencias de Huang en el Congreso (1 y 3 de diciembre)",
+    "fuente": "TrendForce / Bloomberg",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-29",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "La OPEP+ mantiene las cuotas para el 1T27 y no fija las de 2027 por el choque con Irak",
+    "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+    "porque": "Sin cambios de oferta a corto plazo; las divisiones internas dejan la política de 2027 en el aire hasta junio",
+    "fuente": "CNBC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-27",
+    "ticker": "oro",
+    "tipo": "soft",
+    "titular": "La plata sube un 5,3%, su mejor día en casi 10 meses, y el oro recupera los 3.650 $",
+    "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
+    "porque": "Rebote tras el mínimo de 14 meses del oro; afecta a oro y SILV",
+    "fuente": "Kitco",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-29",
+    "ticker": "NVDA",
+    "tipo": "soft",
+    "titular": "Amazon venderá sistemas Trainium a centros de datos de terceros desde finales de 2027",
+    "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+    "porque": "Un competidor directo entra en el mercado de sistemas de IA fuera de la nube",
+    "fuente": "Bloomberg",
+    "idioma": "EN"
   }
 ]
