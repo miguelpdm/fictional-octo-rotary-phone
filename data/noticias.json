@@ -1478,5 +1478,65 @@
     "porque": "Un competidor directo entra en el mercado de sistemas de IA fuera de la nube",
     "fuente": "Bloomberg",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "QTRX",
+    "tipo": "duro",
+    "titular": "Quanterix sube un 20% tras comprar 250.000 acciones su presidente, William Donnelly (Form 4)",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001503274&type=4&dateb=&owner=include&count=10",
+    "porque": "Compra del presidente tras la salida del CEO; señal de confianza del consejo",
+    "fuente": "SEC EDGAR",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Nvidia crea un Chief Compliance Officer y exige Fleet Intelligence a los neoclouds de fuera de EE. UU.",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "porque": "Respuesta a la presión sobre exportaciones; dudas de gobernanza porque el responsable reporta al CEO",
+    "fuente": "NVIDIA Newsroom",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Nvidia estudia ampliar o renovar su consejo tras la crisis de Huang (Semafor)",
+    "url": "https://www.semafor.com/article/11/30/2026/nvidia-mulls-board-changes-to-strengthen-governance",
+    "porque": "Gobernanza; sin proceso formal ni candidatos",
+    "fuente": "Semafor",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "ACN",
+    "tipo": "duro",
+    "titular": "Accenture compra el 70% de IAV y forma una JV de ingeniería con IA con Volkswagen",
+    "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture",
+    "porque": "M&A en Europa que la lleva a la ingeniería de producto; sin importe publicado",
+    "fuente": "Accenture Newsroom",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "NVDA",
+    "tipo": "soft",
+    "titular": "Nvidia y sus socios desplegarán más de 200.000 GPU en Israel hasta 2030",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+    "porque": "Demanda soberana de IA que no depende de China",
+    "fuente": "NVIDIA IR",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-11-30",
+    "ticker": "SPGI",
+    "tipo": "soft",
+    "titular": "S&P DJI y MSCI revisan la estructura GICS para 2028",
+    "url": "https://press.spglobal.com/2026-11-30-S-P-DOW-JONES-INDICES-AND-MSCI-ANNOUNCE-REVISIONS-TO-THE-GLOBAL-INDUSTRY-CLASSIFICATION-STANDARD-GICS-R-STRUCTURE-IN-2028",
+    "porque": "Refuerza la franquicia de índices",
+    "fuente": "S&P Global",
+    "idioma": "EN"
   }
 ]
