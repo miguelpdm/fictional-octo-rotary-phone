@@ -1628,5 +1628,85 @@
     "porque": "Nuevo benchmark propio ligado a la IA",
     "fuente": "S&P Global",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "GRF",
+    "tipo": "duro",
+    "titular": "Cae un 9,17%, hasta 9,81 € (ya sin el dividendo de 0,15 €), al día siguiente de anunciar que Abia sale el 31-mar sin sucesor. Además, BofA la bajó a underperform desde neutral el 1-dic",
+    "url": "https://www.eldiario.es/economia/grifols-cae-9-anunciar-salida-consejero-delegado-jose-ignacio-abia_1_13712266.html",
+    "porque": "El mercado le pone precio al riesgo de gobernanza y de relevo. Lo de Abia ya te lo conté; lo nuevo es la caída",
+    "fuente": "Europa Press/elDiario.es",
+    "idioma": "ES"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "El DOJ ha enviado citaciones a Nvidia como testigo, no como investigada, en las causas de contrabando de chips a China (Megaspeed, Super Micro)",
+    "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+    "porque": "Matiza lo que dijo Vance de que no había investigación: Nvidia no es el objetivo, pero entra en las causas penales de exportación",
+    "fuente": "NBC News",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Según Meeks, Huang declaró que Trump pidió al principio el 50% de los beneficios de las H200 vendidas a China (se quedó en el 25%) y que la Administración pidió una donación de 25 M$ para el salón de baile de la Casa Blanca",
+    "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+    "porque": "Más riesgo político y reputacional sobre el negocio con China, y sobre el margen de esas ventas",
+    "fuente": "House Foreign Affairs, demócratas",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "NVDA",
+    "tipo": "soft",
+    "titular": "Crawford (comité de Inteligencia de la Cámara) pide a Huang que comparezca a puerta cerrada el 9-dic sobre amenazas de contraespionaje",
+    "url": "https://thehill.com/homenews/house/6255500-crawford-requests-huang-intelligence-briefing/",
+    "porque": "Otra comparecencia en el frente de gobierno",
+    "fuente": "The Hill",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "ACN",
+    "tipo": "soft",
+    "titular": "Crea una empresa 50:50 con Jio para productos de IA de «empresa autónoma» (telecos, retail, energía). TechCrunch habla de ~480 M$; empezará a operar a mediados o finales de 2027",
+    "url": "https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide",
+    "porque": "Es su posicionamiento en IA agéntica, que es la tesis frente a la disrupción",
+    "fuente": "Accenture Newsroom",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "ACN",
+    "tipo": "soft",
+    "titular": "Confirma un incidente de seguridad después de que INC Ransom dijera haberle robado 35 GB; según Accenture, afecta a un solo entorno y no ve impacto amplio en clientes",
+    "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+    "porque": "Riesgo reputacional bajo, por ahora sin impacto en clientes",
+    "fuente": "The Record",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "PG",
+    "tipo": "soft",
+    "titular": "El CFO Schulten, en la conferencia de Morgan Stanley, se dice cómodo con la guía del FY27: 29 de sus 50 principales combinaciones categoría-país ganan o mantienen cuota",
+    "url": "https://www.investing.com/news/transcripts/procter--gamble-at-morgan-stanley-conference-share-gains-build-93CH-5061844",
+    "porque": "Guía reiterada y la reestructuración empieza a estabilizar la cuota",
+    "fuente": "Investing.com",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "ticker": "Redeia",
+    "tipo": "soft",
+    "titular": "REE dice que los servicios de ajuste costaron más de 5.135 M€ hasta noviembre (+35,6%) y subieron 4.770 M€ los ingresos de las generadoras, y señala a los precios que ofertan Iberdrola y Endesa",
+    "url": "https://www.ree.es/es/nota-de-prensa/2026/12/servicios-ajuste-4770-millones-euros-ingresos-generadoras-noviembre",
+    "porque": "Reabre el choque con las eléctricas por el coste de la operación reforzada tras el apagón",
+    "fuente": "Red Eléctrica",
+    "idioma": "ES"
   }
 ]
