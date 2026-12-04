@@ -802,10 +802,17 @@ html:not([data-theme]) .theme-btn .icon-sun { display: none; }
 }
 .chart-wide {
   width: 100%;
-  height: 140px;
+  height: auto;
+  aspect-ratio: 4 / 3;
   cursor: crosshair;
   margin-bottom: 0.15rem;
   touch-action: pan-y;
+}
+.chart-wide svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 .chart-wide.is-chart-lock { touch-action: none; }
 
@@ -1317,7 +1324,6 @@ footer {
 }
 
 .lookup-card .chart-wide {
-  height: 168px;
   margin-bottom: 0.4rem;
 }
 
@@ -1412,7 +1418,6 @@ footer {
 .compare-legend .flat { color: var(--muted); }
 
 .chart-compare {
-  height: 180px;
   margin-bottom: 0.2rem;
 }
 

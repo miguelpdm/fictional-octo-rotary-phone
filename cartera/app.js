@@ -16,6 +16,8 @@
   const COMPARE_MAX = 6;
   const COMPARE_COLORS = ["var(--cmp-0)", "var(--cmp-1)", "var(--cmp-2)", "var(--cmp-3)", "var(--cmp-4)", "var(--cmp-5)"];
   const AGG_ID = "__CARTERA__";
+  const WIDE_CHART_W = 320;
+  const WIDE_CHART_H = 240;
   const NY_TZ = "America/New_York";
   const US_GOOD_FRIDAY = {
     2024: "2024-03-29",
@@ -1618,8 +1620,8 @@
 
   function chartHtml(points, previousClose, wide, currency, tipMode, unit) {
     const samples = sparkSamples(points);
-    const w = wide ? 320 : 72;
-    const h = wide ? 140 : 36;
+    const w = wide ? WIDE_CHART_W : 72;
+    const h = wide ? WIDE_CHART_H : 36;
     const klass = wide ? "chart chart-wide" : "chart chart-mini";
     if (samples.length < 2) {
       return `<div class="${klass}" aria-hidden="true"><svg viewBox="0 0 ${w} ${h}"></svg></div>`;
@@ -2811,8 +2813,8 @@
   }
 
   function compareChartHtml(aligned, rangeId) {
-    const w = 320;
-    const h = 168;
+    const w = WIDE_CHART_W;
+    const h = WIDE_CHART_H;
     const times = aligned.times || [];
     const series = aligned.series || [];
     if (times.length < 2 || !series.some((item) => item.values.filter((v) => v != null).length >= 2)) {
@@ -2970,8 +2972,8 @@
       return;
     }
     if (times.length < 2) return;
-    const w = 320;
-    const h = 168;
+    const w = WIDE_CHART_W;
+    const h = WIDE_CHART_H;
     const nums = series.flatMap((item) => (item.values || []).filter((v) => v != null));
     if (!nums.length) return;
     const min = Math.min(0, ...nums);
@@ -3248,8 +3250,8 @@
 
   function chartBox(chart) {
     return {
-      w: 320,
-      h: chart.dataset.compare === "1" ? 168 : chart.dataset.wide === "1" ? 140 : 36
+      w: chart.dataset.wide === "1" || chart.dataset.compare === "1" ? WIDE_CHART_W : 72,
+      h: chart.dataset.wide === "1" || chart.dataset.compare === "1" ? WIDE_CHART_H : 36
     };
   }
 
@@ -3365,8 +3367,8 @@
     const prevRaw = chart.dataset.prev;
     const previousClose = prevRaw === "" ? null : Number(prevRaw);
     const wide = chart.dataset.wide === "1";
-    const w = wide ? 320 : 72;
-    const h = wide ? 140 : 36;
+    const w = wide ? WIDE_CHART_W : 72;
+    const h = wide ? WIDE_CHART_H : 36;
     const values = samples.map((p) => p.v);
     const min = Math.min(...values, previousClose ?? values[0]);
     const max = Math.max(...values, previousClose ?? values[0]);
