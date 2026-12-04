@@ -1,0 +1,150 @@
+{
+ "fecha": "2026-12-04",
+ "secciones": [
+  {
+   "nombre": "España",
+   "items": [
+    {
+     "titular": "PP y Vox aceleran su pacto: el PP da por hecho que Vox entrará en el Gobierno y ofrece negociar hasta cinco presupuestos",
+     "url": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
+     "fuente": "La Vanguardia",
+     "nota": "También en El Mundo y El País"
+    },
+    {
+     "titular": "La Fiscalía pide escuchar a Cerdán antes de decidir si imputa a Sánchez, en contra de lo que pedía la UCO",
+     "url": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html",
+     "fuente": "La Vanguardia",
+     "nota": "También en elDiario.es y El País"
+    },
+    {
+     "titular": "El plan de «remigración» de Vox contempla deportar a españoles nacionalizados",
+     "url": "https://www.eldiario.es/desalambre/plan-remigracion-vox-quiere-aplicar-gobierno-contempla-deportacion-espanoles-nacionalizados_1_13714278.html",
+     "fuente": "elDiario.es"
+    },
+    {
+     "titular": "Detenidos el hacker Alcasec y Anas Andaloussi, colaborador de El Hormiguero, por narcotráfico y blanqueo",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b119cccfdddff60658b45cb.html",
+     "fuente": "El Mundo"
+    }
+   ]
+  },
+  {
+   "nombre": "Internacional",
+   "items": [
+    {
+     "titular": "Edmundo González deja el exilio en Madrid y vuelve a Venezuela",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+     "fuente": "BBC",
+     "nota": "También en ABC y El Mundo"
+    },
+    {
+     "titular": "Rusia golpea un centro comercial en Kiev en una nueva oleada de ataques mortales",
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+     "fuente": "BBC"
+    },
+    {
+     "titular": "Muere el jefe de la Armada siria en un incidente en una base saudí; los hutíes reivindican un ataque",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+     "fuente": "BBC",
+     "nota": "También en WSJ"
+    },
+    {
+     "titular": "Carney abandona el objetivo climático de Canadá para 2030",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "fuente": "The Guardian",
+     "nota": "También en BBC"
+    }
+   ]
+  },
+  {
+   "nombre": "Economía y mercados",
+   "items": [
+    {
+     "titular": "El bitcoin cae a mínimos de dos años por el miedo a que la IA rompa su criptografía",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+     "fuente": "BBC",
+     "nota": "También en FT, La Vanguardia y Expansión"
+    },
+    {
+     "titular": "Las bolsas caen por las dudas sobre los ingresos de la IA; SoftBank se hunde tras un informe sobre OpenAI",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+     "fuente": "Bloomberg",
+     "nota": "SoftBank: bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
+    },
+    {
+     "titular": "La India sorprende con una subida de tipos de 50 puntos básicos",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
+     "fuente": "Bloomberg"
+    },
+    {
+     "titular": "Beatriz Corredor saldrá de la presidencia de Redeia",
+     "url": "https://www.elmundo.es/economia/2026/12/04/6b11aba1e85ecee47f8b45ae.html",
+     "fuente": "El Mundo"
+    }
+   ]
+  },
+  {
+   "nombre": "Tecnología e IA",
+   "items": [
+    {
+     "titular": "Actualización: OpenAI, Anthropic, Microsoft, Google y Apple piden migrar ya al cifrado poscuántico; «ya no es un simulacro»",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "fuente": "The Guardian",
+     "nota": "FT: el aviso de EE UU lo desencadenaron revelaciones de OpenAI y Anthropic"
+    },
+    {
+     "titular": "Actualización Nvidia: el Senado abronca a Jensen Huang en una vista de tres horas; admite que debió ser más prudente con los chips en China",
+     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+     "fuente": "NYT",
+     "nota": "También en BBC, FT y Le Monde"
+    },
+    {
+     "titular": "China propone regular la relación entre humanos y robots de compañía, con un «interruptor» emocional",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+     "fuente": "The Guardian",
+     "nota": "También en BBC"
+    },
+    {
+     "titular": "DeepSeek y Moonshot se lanzan a la «IA física» para robots",
+     "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de",
+     "fuente": "FT"
+    }
+   ]
+  },
+  {
+   "nombre": "IA en X",
+   "items": [
+    {
+     "titular": "MisalignmentBench: un benchmark que mide cuánto se autosabotean los agentes en tareas largas",
+     "url": "https://x.com/FaztTech/status/2128646605754511378",
+     "fuente": "@FaztTech"
+    },
+    {
+     "titular": "Qwen4-27B ya funciona en Hugging Face Transformers",
+     "url": "https://x.com/SergioGMN/status/2128633029262463331",
+     "fuente": "@SergioGMN"
+    },
+    {
+     "titular": "Mirage lanza Tesseract: vídeo con IA a partir de una escena 3D definida antes",
+     "url": "https://x.com/santtiagom_/status/2128590030977601653",
+     "fuente": "@santtiagom_"
+    },
+    {
+     "titular": "Solikely: agentes personales que se descubren, negocian y transaccionan entre ellos",
+     "url": "https://x.com/deanwperkins/status/2128591284176888003",
+     "fuente": "@deanwperkins"
+    },
+    {
+     "titular": "Curso gratuito de Stanford sobre ingeniería de agentes de IA (RAG, tools, memoria, multiagente)",
+     "url": "https://x.com/santtiagom_/status/2128617358491349155",
+     "fuente": "@santtiagom_"
+    },
+    {
+     "titular": "Cloudflare Radar: herramienta para comprobar si tu navegador y tu web soportan cifrado poscuántico",
+     "url": "https://x.com/dani_avila7/status/2128622024620658942",
+     "fuente": "@dani_avila7"
+    }
+   ]
+  }
+ ]
+}
