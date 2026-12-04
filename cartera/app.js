@@ -17,7 +17,7 @@
   const COMPARE_COLORS = ["var(--cmp-0)", "var(--cmp-1)", "var(--cmp-2)", "var(--cmp-3)", "var(--cmp-4)", "var(--cmp-5)"];
   const AGG_ID = "__CARTERA__";
   const WIDE_CHART_W = 320;
-  const WIDE_CHART_H = 240;
+  const WIDE_CHART_H = 198;
   const NY_TZ = "America/New_York";
   const US_GOOD_FRIDAY = {
     2024: "2024-03-29",
@@ -1639,6 +1639,7 @@
     const firstX = x(lineSamples[0].t);
     const area = `${d} L ${lastX} ${yPrev} L ${firstX} ${yPrev} Z`;
     const strokeW = wide ? 2 : 1.5;
+    const strokeFx = wide ? ` vector-effect="non-scaling-stroke"` : "";
     const uid = `c${chartUid += 1}`;
     const yClip = Math.max(0, Math.min(h, yPrev));
     const defs = previousClose == null ? "" : `
@@ -1648,21 +1649,21 @@
         </defs>`;
     const split = previousClose == null
       ? `<path d="${area}" fill="#8b95a5" opacity="0.16"></path>
-        <path d="${d}" fill="none" stroke="#8b95a5" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round"></path>`
+        <path d="${d}" fill="none" stroke="#8b95a5" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round"${strokeFx}></path>`
       : `<g clip-path="url(#${uid}-up)">
           <path d="${area}" fill="#30d158" opacity="0.22"></path>
-          <path d="${d}" fill="none" stroke="#30d158" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round"></path>
+          <path d="${d}" fill="none" stroke="#30d158" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round"${strokeFx}></path>
         </g>
         <g clip-path="url(#${uid}-dn)">
           <path d="${area}" fill="#ff453a" opacity="0.22"></path>
-          <path d="${d}" fill="none" stroke="#ff453a" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round"></path>
+          <path d="${d}" fill="none" stroke="#ff453a" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round"${strokeFx}></path>
         </g>
-        <line x1="0" x2="${w}" y1="${yPrev}" y2="${yPrev}" stroke="#c5cad3" stroke-dasharray="3 3" stroke-width="1" opacity="0.85"></line>`;
+        <line x1="0" x2="${w}" y1="${yPrev}" y2="${yPrev}" stroke="#c5cad3" stroke-dasharray="3 3" stroke-width="1" opacity="0.85"${strokeFx}></line>`;
     const payload = encodeURIComponent(JSON.stringify(samples));
     const rangeSel = wide ? `<g class="range-sel" hidden>
           <rect class="range-fill" y="0" height="${h}" x="0" width="0"></rect>
-          <line class="range-v range-v0" y1="0" y2="${h}"></line>
-          <line class="range-v range-v1" y1="0" y2="${h}"></line>
+          <line class="range-v range-v0" y1="0" y2="${h}" vector-effect="non-scaling-stroke"></line>
+          <line class="range-v range-v1" y1="0" y2="${h}" vector-effect="non-scaling-stroke"></line>
         </g>` : "";
     const label = wide
       ? "Gráfico. Un dedo: precio en un punto. Dos dedos o mantener pulsado y arrastrar: rango. Con ratón, clic y arrastre."
@@ -1673,7 +1674,7 @@
         ${split}
         ${rangeSel}
         <g class="xh" hidden>
-          <line class="xh-v" y1="0" y2="${h}"></line>
+          <line class="xh-v" y1="0" y2="${h}"${strokeFx}></line>
           <circle class="xh-dot" r="${wide ? 4.2 : 3}"></circle>
         </g>
       </svg>
@@ -2835,7 +2836,7 @@
       const pts = times.map((t, i) => (item.values[i] == null ? null : `${x(t)} ${y(item.values[i])}`)).filter(Boolean);
       if (pts.length < 2) return "";
       const d = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${p}`).join(" ");
-      return `<path d="${d}" fill="none" stroke="${item.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path>`;
+      return `<path d="${d}" fill="none" stroke="${item.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>`;
     }).join("");
     const dots = series.map((item, i) => (
       `<circle class="xh-dot" data-cmp="${i}" r="4.2" fill="${item.color}" stroke="var(--xh-ring)"></circle>`
@@ -2852,15 +2853,15 @@
     return `<div class="compare-legend">${legend}</div>
       <div class="chart chart-wide chart-compare" role="img" aria-label="Comparación. Un dedo: % en un punto. Dos dedos o mantener pulsado y arrastrar: rango. Con ratón, clic y arrastre." data-compare="1" data-wide="1" data-tip="${rangeTipMode(rangeId)}" data-times="${payloadTimes}" data-series="${payloadSeries}">
         <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
-          <line x1="0" x2="${w}" y1="${y0}" y2="${y0}" stroke="#c5cad3" stroke-dasharray="3 3" stroke-width="1" opacity="0.85"></line>
+          <line x1="0" x2="${w}" y1="${y0}" y2="${y0}" stroke="#c5cad3" stroke-dasharray="3 3" stroke-width="1" opacity="0.85" vector-effect="non-scaling-stroke"></line>
           ${paths}
           <g class="range-sel" hidden>
             <rect class="range-fill" y="0" height="${h}" x="0" width="0"></rect>
-            <line class="range-v range-v0" y1="0" y2="${h}"></line>
-            <line class="range-v range-v1" y1="0" y2="${h}"></line>
+            <line class="range-v range-v0" y1="0" y2="${h}" vector-effect="non-scaling-stroke"></line>
+            <line class="range-v range-v1" y1="0" y2="${h}" vector-effect="non-scaling-stroke"></line>
           </g>
           <g class="xh" hidden>
-            <line class="xh-v" y1="0" y2="${h}"></line>
+            <line class="xh-v" y1="0" y2="${h}" vector-effect="non-scaling-stroke"></line>
             ${dots}
           </g>
         </svg>
