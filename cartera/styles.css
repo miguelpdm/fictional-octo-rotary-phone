@@ -714,6 +714,7 @@ html:not([data-theme]) .theme-btn .icon-sun { display: none; }
   position: absolute;
   top: 0.15rem;
   right: 0;
+  z-index: 2;
 }
 
 .chart-col-wide {
@@ -731,6 +732,12 @@ html:not([data-theme]) .theme-btn .icon-sun { display: none; }
   width: 100%;
   margin-bottom: 0;
   gap: 0.16rem;
+}
+
+.details .chart-ranges {
+  margin-right: 3.6rem;
+  width: auto;
+  max-width: calc(100% - 3.6rem);
 }
 
 .chart-ranges .chip {
@@ -802,8 +809,7 @@ html:not([data-theme]) .theme-btn .icon-sun { display: none; }
 }
 .chart-wide {
   width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
+  height: clamp(200px, 62vw, 300px);
   cursor: crosshair;
   margin-bottom: 0.15rem;
   touch-action: pan-y;
@@ -813,6 +819,10 @@ html:not([data-theme]) .theme-btn .icon-sun { display: none; }
   inset: 0;
   width: 100%;
   height: 100%;
+}
+.chart-wide path,
+.chart-wide line {
+  vector-effect: non-scaling-stroke;
 }
 .chart-wide.is-chart-lock { touch-action: none; }
 
