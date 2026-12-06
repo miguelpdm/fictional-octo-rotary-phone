@@ -1,0 +1,131 @@
+{
+ "fecha": "2026-12-06",
+ "secciones": [
+  {
+   "nombre": "España",
+   "items": [
+    {
+     "titular": "Abascal decide investir a Feijóo haya o no acuerdo con el PP",
+     "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+     "fuente": "El Mundo"
+    },
+    {
+     "titular": "Actualización: el PSOE cierra filas alrededor de Armengol y aceptará la fecha de sucesión que fije la gestora",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/el-psoe-inicia-su-rearme-con-una-imagen-de-armonia-alrededor-de-armengol.html",
+     "fuente": "El País",
+     "nota": "También en El Mundo: https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html"
+    },
+    {
+     "titular": "El equipo de Feijóo pide al Gobierno neutralidad y transparencia en el traspaso de poder",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html",
+     "fuente": "La Vanguardia"
+    }
+   ]
+  },
+  {
+   "nombre": "Internacional",
+   "items": [
+    {
+     "titular": "Actualización: EE UU fusila a Nidal Hasan, autor de la matanza de Fort Hood, el primer fusilamiento militar desde la II Guerra Mundial",
+     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+     "fuente": "BBC",
+     "nota": "También NYT, Le Monde, El Mundo y La Vanguardia"
+    },
+    {
+     "titular": "China ha probado un arma en el espacio, según un alto cargo de EE UU",
+     "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+     "fuente": "NYT"
+    },
+    {
+     "titular": "Irán se quedará sin ningún ingreso por petróleo a final de año, según el jefe de la CIA",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+     "fuente": "Bloomberg"
+    },
+    {
+     "titular": "Le Pen se reunirá con Meloni en un acercamiento por sorpresa",
+     "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f",
+     "fuente": "FT",
+     "nota": "Meloni, de vuelta en Atreju, según Le Monde"
+    }
+   ]
+  },
+  {
+   "nombre": "Economía y mercados",
+   "items": [
+    {
+     "titular": "La UE ya le da a Italia el 100% de los fondos y duda si España merece llegar al 60%",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/06/6b11aba0e9cf4a4b658b459c.html",
+     "fuente": "El Mundo"
+    },
+    {
+     "titular": "Los fabricantes de chips buscan depender menos de Nvidia",
+     "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
+     "fuente": "FT"
+    },
+    {
+     "titular": "Los banqueros, molestos con el riesgo de IA de las Big Tech: «Comprar el extintor al pirómano»",
+     "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1",
+     "fuente": "FT"
+    }
+   ]
+  },
+  {
+   "nombre": "Tecnología e IA",
+   "items": [
+    {
+     "titular": "La jefa del MI6 advierte de los riesgos «catastróficos» de la IA y de la guerra cognitiva rusa",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+     "fuente": "The Guardian",
+     "nota": "También en el FT"
+    },
+    {
+     "titular": "Marcha en Londres para pedir que se regule la IA",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+     "fuente": "The Guardian"
+    },
+    {
+     "titular": "Actualización: OpenAI y Anthropic aceleran sus planes para renovar el cifrado y sacan un comunicado conjunto",
+     "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac",
+     "fuente": "FT"
+    },
+    {
+     "titular": "La carrera de IA entre EE UU y China tiene nervioso al resto del mundo",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+     "fuente": "NYT"
+    }
+   ]
+  },
+  {
+   "nombre": "IA en X",
+   "items": [
+    {
+     "titular": "DeepMind revisa papers de matemáticas pasándolos a Lean 4 con IA: si una demostración falla, genera un contraejemplo y arregla el teorema",
+     "url": "https://x.com/alvarombt/status/2129290710163808466",
+     "fuente": "X @alvarombt",
+     "nota": "Citando a @LuminaBench"
+    },
+    {
+     "titular": "Google podría estar probando un Gemini secreto en Arena; se habla de Krypton o de un checkpoint nuevo de Neon",
+     "url": "https://x.com/minchoi/status/2129248691366048092",
+     "fuente": "X @minchoi"
+    },
+    {
+     "titular": "T3 Code Mobile 2.5 y T3 Code 0.1.14: selector de modelos mejorado, se reconecta más rápido y hay bindings de Antigravity nuevos",
+     "url": "https://x.com/jullerino/status/2129346016906465749",
+     "fuente": "X @jullerino",
+     "nota": "Más en https://x.com/theo/status/2129348795649704357"
+    },
+    {
+     "titular": "samwise: un bot que programa rutinas para que el código de los agentes sea más determinista y gaste menos tokens",
+     "url": "https://x.com/poteto/status/2129302748898484386",
+     "fuente": "X @poteto"
+    },
+    {
+     "titular": "Ya se puede probar el provider de Terraform de platform.claude.com",
+     "url": "https://x.com/dani_avila7/status/2129422269030240274",
+     "fuente": "X @dani_avila7"
+    }
+   ]
+  }
+ ]
+}
