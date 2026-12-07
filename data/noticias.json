@@ -1788,5 +1788,65 @@
     "porque": "Vuelve la demanda de refugio antes del dato de empleo",
     "fuente": "CNBC",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-04",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Retrasa el 10-Q del 3T FY27 (NT 10-Q), reconoce debilidades materiales de control interno y revisa envíos de producto controlado en Taiwán; −7,8% a 138,81 $",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "porque": "El problema pasa de gobierno corporativo a control financiero y cumplimiento de exportación; el 7-dic el Taiex cae un 5,07%",
+    "fuente": "SEC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-06",
+    "ticker": "NVDA",
+    "tipo": "soft",
+    "titular": "El fiscal general Blanche dice que no hay pruebas de delito de Nvidia ni de Huang, aunque siguen las investigaciones de exportación",
+    "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+    "porque": "Rebaja algo el riesgo penal; las investigaciones siguen abiertas",
+    "fuente": "CNBC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-04",
+    "ticker": "UMG",
+    "tipo": "soft",
+    "titular": "El 2º Circuito ve la apelación de Drake contra UMG por difamación en «Not Like Us»; pendiente de sentencia",
+    "url": "https://www.digitalmusicnews.com/2026/12/04/drake-umg-lawsuit-appeal-hearing/",
+    "porque": "Riesgo legal acotado; en primera instancia ganó UMG",
+    "fuente": "Digital Music News",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-05",
+    "ticker": "UMG",
+    "tipo": "soft",
+    "titular": "YouTube saca de los pagos por suscripción los temas 100% IA; UMG lo aplaude",
+    "url": "https://www.stereogum.com/2526673/youtube-demonetizes-ai-music/news",
+    "porque": "Va a favor de la tesis de proteger el catálogo frente a la IA",
+    "fuente": "Stereogum",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-04",
+    "ticker": "oro",
+    "tipo": "soft",
+    "titular": "El empleo de EE. UU. cae en 6.000 y el oro rebota hasta ~3.793 $ (plata ~46,2 $) antes del FOMC del 9-dic",
+    "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+    "porque": "Semana volátil para oro y SILV: Fed el 9-dic e IPC el 10-dic",
+    "fuente": "Kitco",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-06",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "UKMTO: cinco ataques a petroleros frente a Fujairah, Khor Fakkan y Dibba (4-6 dic); sin tránsitos de grandes mercantes por Ormuz del 3 al 5-dic",
+    "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+    "porque": "Los ataques llegan a la vía alternativa a Ormuz; Brent ~91,6 $ el 5-dic",
+    "fuente": "UKMTO",
+    "idioma": "EN"
   }
 ]
