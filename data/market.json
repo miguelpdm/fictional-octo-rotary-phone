@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:24:57.481993+00:00",
+  "updatedAt": "2026-12-08T19:29:04.559705+00:00",
   "indices": [
     {
       "name": "IBEX 35",
@@ -12,17 +12,17 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7258.07,
-      "change": -39.0,
-      "changePct": -0.534461091917715,
+      "price": 7255.05,
+      "change": -42.01999999999953,
+      "changePct": -0.5758475662149264,
       "currency": "USD"
     },
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "price": 24023.059,
-      "change": -163.72099999999773,
-      "changePct": -0.6769028370043377,
+      "price": 24009.201,
+      "change": -177.5789999999979,
+      "changePct": -0.7341985994001596,
       "currency": "USD"
     },
     {
