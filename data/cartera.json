@@ -357,6 +357,17 @@
       "alwaysOpen": true,
       "utcOpenBaseline": true,
       "category": "crypto"
+    },
+    {
+      "symbol": "NFLX",
+      "tv": "NASDAQ:NFLX",
+      "yahoo": "NFLX",
+      "name": "Netflix",
+      "benchmark": "XLC",
+      "quantity": null,
+      "avgCost": null,
+      "category": "quality",
+      "lista": "secundaria"
     }
   ]
 }
