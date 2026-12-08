@@ -368,6 +368,17 @@
       "avgCost": null,
       "category": "quality",
       "lista": "secundaria"
+    },
+    {
+      "symbol": "NU",
+      "tv": "NYSE:NU",
+      "yahoo": "NU",
+      "name": "Nu Holdings",
+      "benchmark": "XLF",
+      "quantity": null,
+      "avgCost": null,
+      "category": "growth",
+      "lista": "secundaria"
     }
   ]
 }
