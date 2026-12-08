@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:42:33.024498+00:00",
+  "updatedAt": "2026-12-08T05:16:23.450558+00:00",
   "indices": [
     {
       "name": "IBEX 35",
@@ -12,17 +12,17 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7219.03,
-      "change": -186.94999999999982,
-      "changePct": -2.524311434813486,
+      "price": 7222.54,
+      "change": -183.4399999999996,
+      "changePct": -2.4769173019640833,
       "currency": "USD"
     },
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "price": 23811.703,
-      "change": -961.3169999999991,
-      "changePct": -3.8804998340937003,
+      "price": 23826.035,
+      "change": -946.9850000000006,
+      "changePct": -3.8226465727634364,
       "currency": "USD"
     },
     {
@@ -39,14 +39,14 @@
       "price": 6188.39,
       "change": -13.149999999999636,
       "changePct": -0.2120441051738703,
-      "currency": "EUR"
+      "currency": null
     },
     {
       "name": "VIX (miedo)",
       "symbol": "^VIX",
-      "price": 23.57,
-      "change": 1.8999999999999986,
-      "changePct": 8.767881864328556,
+      "price": 23.26,
+      "change": 1.5899999999999999,
+      "changePct": 7.337332718043377,
       "currency": "USD"
     }
   ],
