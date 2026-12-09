@@ -204,16 +204,6 @@
       "category": "value"
     },
     {
-      "symbol": "ADBE",
-      "tv": "NASDAQ:ADBE",
-      "yahoo": "ADBE",
-      "name": "Adobe",
-      "benchmark": "IGV",
-      "quantity": null,
-      "avgCost": null,
-      "category": "quality"
-    },
-    {
       "symbol": "RED.MC",
       "tv": "BME:RED",
       "yahoo": "RED.MC",
@@ -378,6 +368,17 @@
       "quantity": null,
       "avgCost": null,
       "category": "growth",
+      "lista": "secundaria"
+    },
+    {
+      "symbol": "ADBE",
+      "tv": "NASDAQ:ADBE",
+      "yahoo": "ADBE",
+      "name": "Adobe",
+      "benchmark": "IGV",
+      "quantity": null,
+      "avgCost": null,
+      "category": "quality",
       "lista": "secundaria"
     }
   ]
