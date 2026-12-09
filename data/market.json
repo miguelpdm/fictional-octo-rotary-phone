@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:21:29.027648+00:00",
+  "updatedAt": "2026-12-09T04:18:03.474390+00:00",
   "indices": [
     {
       "name": "IBEX 35",
@@ -28,9 +28,9 @@
     {
       "name": "DAX",
       "symbol": "^GDAXI",
-      "price": 25758.99,
-      "change": -158.05999999999767,
-      "changePct": -0.6098687929374589,
+      "price": 25759.0,
+      "change": -158.04999999999927,
+      "changePct": -0.6098302082991671,
       "currency": "EUR"
     },
     {
@@ -39,7 +39,7 @@
       "price": 6173.87,
       "change": -14.520000000000437,
       "changePct": -0.23463291744703282,
-      "currency": "EUR"
+      "currency": null
     },
     {
       "name": "VIX (miedo)",
