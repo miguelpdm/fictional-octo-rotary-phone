@@ -1898,5 +1898,55 @@
     "porque": "La rebaja de precio pesa en el ingreso por unidad, a cambio de volumen",
     "fuente": "GazeWire",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-08",
+    "ticker": "CHTR",
+    "tipo": "duro",
+    "titular": "Charter +11,48% a 178,39 $ tras avisar AT&T en UBS de menos altas de fibra en el 4T (más de 250.000 frente a 442.000) y de que el cable retiene mejor clientes",
+    "url": "https://www.morningstar.com/news/marketwatch/2026120870/charters-stock-is-leading-sp-500-gainers-and-comcasts-isnt-far-behind-heres-why",
+    "porque": "El principal rival de fibra admite que se frena, lo que alivia la presión sobre los suscriptores de banda ancha de Charter",
+    "fuente": "MarketWatch/Morningstar",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-08",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "El DOJ acusa en una imputación ampliada a Shuwei «Sam» Shao de desviar servidores con GPU Nvidia a China para Megaspeed; ni Nvidia ni Megaspeed imputadas",
+    "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "porque": "Choca con lo que dijo Huang al Congreso y suma presión de gobierno y exportación el día en que vence la prórroga del 10-Q",
+    "fuente": "DOJ",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-08",
+    "ticker": "QTRX",
+    "tipo": "soft",
+    "titular": "Quanterix y TruPath Labs acuerdan ofrecer LucentAD Complete en la red nacional de diagnóstico de TruPath desde el 1-ene-2027; +5,66% a 2,80 $",
+    "url": "https://www.quanterix.com/news-media-center/press-releases/quanterix-and-trupath-labs-partner-to-bring-blood-based-alzheimers-testing-to-community-healthcare-settings/",
+    "porque": "Amplía el canal comercial del test de Alzheimer en sangre hacia atención primaria y residencias; sin cifras económicas",
+    "fuente": "Quanterix IR",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-08",
+    "ticker": "UMG",
+    "tipo": "soft",
+    "titular": "Vevo, joint venture de UMG, Sony Music y Google, cerrará en 2027; ventas y operaciones de vídeo pasan a Sony y UMG durante el 1T27",
+    "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+    "porque": "UMG asume la gestión directa del vídeo musical en YouTube; impacto económico bajo",
+    "fuente": "TechCrunch",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-08",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "Catar acusa a Irán de atacar el metanero Umm Slal (Nakilat) en el Golfo; la Guardia Revolucionaria dice que un petrolero ardió tras chocar con una mina; Brent 90,75 $ (+0,96%)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
+    "porque": "Catalizador nuevo en Ormuz: ataque a un metanero catarí con acusación directa a Irán, aunque el precio apenas se movió",
+    "fuente": "The National",
+    "idioma": "EN"
   }
 ]
