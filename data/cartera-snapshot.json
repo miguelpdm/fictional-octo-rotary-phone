@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:47:09.216836+00:00",
+  "updatedAt": "2026-12-11T00:00:04.745872+00:00",
   "source": "yahoo-finance-chart",
   "delayNote": "Snapshot de Yahoo vía GitHub Actions (~30 min). Las cotizaciones en vivo de la página usan TradingView (~15 min).",
   "quotes": {
@@ -14,7 +14,7 @@
       "timezone": "America/New_York",
       "dayHigh": 2.69,
       "dayLow": 2.36,
-      "volume": 939337,
+      "volume": 939869,
       "fiftyTwoWeekHigh": 8.77,
       "fiftyTwoWeekLow": 1.765,
       "regularMarketTime": 1796936400,
@@ -345,7 +345,7 @@
       "timezone": "America/New_York",
       "dayHigh": 0.48,
       "dayLow": 0.435,
-      "volume": 2509215,
+      "volume": 2918684,
       "fiftyTwoWeekHigh": 1.525,
       "fiftyTwoWeekLow": 0.337,
       "regularMarketTime": 1796936401,
@@ -672,7 +672,7 @@
       "timezone": "America/New_York",
       "dayHigh": 183.33,
       "dayLow": 174.265,
-      "volume": 2381332,
+      "volume": 2381961,
       "fiftyTwoWeekHigh": 254.11,
       "fiftyTwoWeekLow": 101.11,
       "regularMarketTime": 1796936401,
@@ -1438,7 +1438,7 @@
       "timezone": "America/New_York",
       "dayHigh": 14.18,
       "dayLow": 13.16,
-      "volume": 11500317,
+      "volume": 11524962,
       "fiftyTwoWeekHigh": 39.05,
       "fiftyTwoWeekLow": 13.16,
       "regularMarketTime": 1796936402,
@@ -1773,7 +1773,7 @@
       "timezone": "America/New_York",
       "dayHigh": 1.5,
       "dayLow": 1.39,
-      "volume": 479925,
+      "volume": 492081,
       "fiftyTwoWeekHigh": 5.38,
       "fiftyTwoWeekLow": 1.28,
       "regularMarketTime": 1796936401,
@@ -2108,7 +2108,7 @@
       "timezone": "America/New_York",
       "dayHigh": 2.6,
       "dayLow": 2.43,
-      "volume": 3016211,
+      "volume": 3016452,
       "fiftyTwoWeekHigh": 5.36,
       "fiftyTwoWeekLow": 1.565,
       "regularMarketTime": 1796936400,
@@ -4126,7 +4126,7 @@
       "timezone": "America/New_York",
       "dayHigh": 1.79,
       "dayLow": 1.695,
-      "volume": 4390581,
+      "volume": 4390710,
       "fiftyTwoWeekHigh": 2.5,
       "fiftyTwoWeekLow": 0.81,
       "regularMarketTime": 1796936400,
@@ -4844,7 +4844,7 @@
       "timezone": "America/New_York",
       "dayHigh": 10.321,
       "dayLow": 9.32,
-      "volume": 9382505,
+      "volume": 9419189,
       "fiftyTwoWeekHigh": 32.08,
       "fiftyTwoWeekLow": 7.02,
       "regularMarketTime": 1796936401,
@@ -5179,7 +5179,7 @@
       "timezone": "America/New_York",
       "dayHigh": 3.705,
       "dayLow": 3.39,
-      "volume": 12430591,
+      "volume": 12911258,
       "fiftyTwoWeekHigh": 20.72,
       "fiftyTwoWeekLow": 2.605,
       "regularMarketTime": 1796936401,
@@ -5514,7 +5514,7 @@
       "timezone": "America/New_York",
       "dayHigh": 156.69,
       "dayLow": 151.465,
-      "volume": 5647140,
+      "volume": 5687768,
       "fiftyTwoWeekHigh": 220.806,
       "fiftyTwoWeekLow": 143.55,
       "regularMarketTime": 1796936400,
@@ -5849,7 +5849,7 @@
       "timezone": "America/New_York",
       "dayHigh": 176.295,
       "dayLow": 173.5,
-      "volume": 7900187,
+      "volume": 8461457,
       "fiftyTwoWeekHigh": 178.24,
       "fiftyTwoWeekLow": 137.62,
       "regularMarketTime": 1796936547,
@@ -6184,7 +6184,7 @@
       "timezone": "America/New_York",
       "dayHigh": 473.75,
       "dayLow": 460.165,
-      "volume": 1606124,
+      "volume": 1709103,
       "fiftyTwoWeekHigh": 522.469,
       "fiftyTwoWeekLow": 361.031,
       "regularMarketTime": 1796936402,
@@ -6519,7 +6519,7 @@
       "timezone": "America/New_York",
       "dayHigh": 244.815,
       "dayLow": 238.415,
-      "volume": 3481753,
+      "volume": 3483301,
       "fiftyTwoWeekHigh": 291.09,
       "fiftyTwoWeekLow": 118.15,
       "regularMarketTime": 1796936402,
@@ -6854,7 +6854,7 @@
       "timezone": "America/New_York",
       "dayHigh": 132.89,
       "dayLow": 125.08,
-      "volume": 255838584,
+      "volume": 263043196,
       "fiftyTwoWeekHigh": 243.37,
       "fiftyTwoWeekLow": 124.5,
       "regularMarketTime": 1796936400,
@@ -8219,19 +8219,19 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 47306.15,
+      "price": 46879.13,
       "previousClose": 47298.5703125,
-      "change": 7.579687500001455,
-      "changePct": 0.016025193679053563,
+      "change": -419.4403125000026,
+      "changePct": -0.8867927925279245,
       "currency": "USD",
       "exchange": "CCC",
       "timezone": "UTC",
       "dayHigh": 50426.25,
-      "dayLow": 47209.37,
-      "volume": 30790522880,
+      "dayLow": 46894.805,
+      "volume": 30963193856,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
-      "regularMarketTime": 1796939223,
+      "regularMarketTime": 1796947199,
       "spark": [
         {
           "t": 1796936400,
@@ -8271,11 +8271,83 @@
         },
         {
           "t": 1796939100,
-          "v": 47303.05859375
+          "v": 47327.25
         },
         {
-          "t": 1796939223,
-          "v": 47306.1484375
+          "t": 1796939400,
+          "v": 47301.640625
+        },
+        {
+          "t": 1796939700,
+          "v": 47328.76171875
+        },
+        {
+          "t": 1796940000,
+          "v": 47388.55859375
+        },
+        {
+          "t": 1796940300,
+          "v": 47373.890625
+        },
+        {
+          "t": 1796940600,
+          "v": 47387.23046875
+        },
+        {
+          "t": 1796940900,
+          "v": 47363.71875
+        },
+        {
+          "t": 1796941200,
+          "v": 47432.87890625
+        },
+        {
+          "t": 1796941500,
+          "v": 47394.7890625
+        },
+        {
+          "t": 1796941800,
+          "v": 47352.55859375
+        },
+        {
+          "t": 1796942100,
+          "v": 47229.0703125
+        },
+        {
+          "t": 1796942400,
+          "v": 46934.71875
+        },
+        {
+          "t": 1796942700,
+          "v": 47052.12109375
+        },
+        {
+          "t": 1796943000,
+          "v": 46977.4609375
+        },
+        {
+          "t": 1796943300,
+          "v": 46932.80078125
+        },
+        {
+          "t": 1796943600,
+          "v": 46952.94140625
+        },
+        {
+          "t": 1796943900,
+          "v": 47054.5
+        },
+        {
+          "t": 1796944200,
+          "v": 47216.30078125
+        },
+        {
+          "t": 1796944500,
+          "v": 47107.7109375
+        },
+        {
+          "t": 1796947199,
+          "v": 46879.12890625
         }
       ],
       "source": "yahoo-chart"
@@ -8291,7 +8363,7 @@
       "timezone": "America/New_York",
       "dayHigh": 61.255,
       "dayLow": 59.21,
-      "volume": 34996250,
+      "volume": 35448998,
       "fiftyTwoWeekHigh": 108.95,
       "fiftyTwoWeekLow": 56.56,
       "regularMarketTime": 1796936400,
@@ -8626,7 +8698,7 @@
       "timezone": "America/New_York",
       "dayHigh": 12.91,
       "dayLow": 12.23,
-      "volume": 67778493,
+      "volume": 67790235,
       "fiftyTwoWeekHigh": 18.98,
       "fiftyTwoWeekLow": 11.2,
       "regularMarketTime": 1796936402,
@@ -8961,7 +9033,7 @@
       "timezone": "America/New_York",
       "dayHigh": 206.66,
       "dayLow": 197.42,
-      "volume": 15476314,
+      "volume": 15526064,
       "fiftyTwoWeekHigh": 362.71,
       "fiftyTwoWeekLow": 190.12,
       "regularMarketTime": 1796936401,
