@@ -1,0 +1,149 @@
+{
+ "fecha": "2026-12-13",
+ "secciones": [
+  {
+   "nombre": "España",
+   "items": [
+    {
+     "titular": "El PP busca encaje legal a la «remigración» de Vox en el nuevo reglamento europeo de retorno",
+     "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
+     "fuente": "El País"
+    },
+    {
+     "titular": "Vox aprieta al PP para romper el «cordón» en Europa; Abascal pide un «cambio tranquilo»",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+     "fuente": "El Mundo",
+     "nota": "También en La Vanguardia"
+    },
+    {
+     "titular": "Actualización: Puigdemont reivindica el 1-O y recupera la retórica del procés en su vuelta; PP y Vox cargan contra la amnistía",
+     "url": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html",
+     "fuente": "La Vanguardia",
+     "nota": "También BBC y Le Monde"
+    },
+    {
+     "titular": "Pasqual Maragall, en estado grave",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
+     "fuente": "La Vanguardia",
+     "nota": "También El Mundo"
+    },
+    {
+     "titular": "Defensa rechaza el submarino S82 de Navantia: 1.000 millones más de déficit para las primeras cuentas de Feijóo",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html",
+     "fuente": "El Mundo"
+    }
+   ]
+  },
+  {
+   "nombre": "Internacional",
+   "items": [
+    {
+     "titular": "Explosiones en una fábrica de explosivos cerca de Belgrado: 11 muertos y más de 1.700 heridos; no descartan sabotaje",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+     "fuente": "BBC",
+     "nota": "También NYT, WSJ, Bloomberg y Le Monde"
+    },
+    {
+     "titular": "Trump dice que Putin entrará por vídeo en el G20 de Miami y aparta a Zelenski tras una llamada tensa",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+     "fuente": "Bloomberg",
+     "nota": "También FT y Le Monde"
+    },
+    {
+     "titular": "Trump sobre Cuba: «algo sucederá en un futuro no muy lejano»; Díaz-Canel responde que nadie podrá vencerles",
+     "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+     "fuente": "El País"
+    },
+    {
+     "titular": "Dimite el primer ministro belga tras fracasar las negociaciones del presupuesto",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+     "fuente": "BBC"
+    }
+   ]
+  },
+  {
+   "nombre": "Economía y mercados",
+   "items": [
+    {
+     "titular": "Una fintech respaldada por el Kremlin blanqueó 10.000 millones de dólares con Tether",
+     "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328",
+     "fuente": "FT"
+    },
+    {
+     "titular": "La banca de EE UU se desploma y el value bate al growth por el mayor margen desde 2000",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+     "fuente": "Bloomberg",
+     "nota": "El dato del value, en WSJ"
+    },
+    {
+     "titular": "El mayor ETF apalancado del boom de la IA acaba en desplome",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+     "fuente": "Bloomberg"
+    },
+    {
+     "titular": "Canadá e India firman un acuerdo comercial que elimina o rebaja el 95% de los aranceles",
+     "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49",
+     "fuente": "FT",
+     "nota": "También Le Monde"
+    },
+    {
+     "titular": "AstraZeneca, cerca de comprar la biotech Rhythm por unos 10.000 millones de dólares",
+     "url": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d",
+     "fuente": "FT"
+    }
+   ]
+  },
+  {
+   "nombre": "Tecnología e IA",
+   "items": [
+    {
+     "titular": "Detrás de la purga del jefe de Shanghái por Xi: choques por la política de IA",
+     "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a",
+     "fuente": "WSJ"
+    },
+    {
+     "titular": "Actualización ciberataques: caen Premier Inn, Gumtree y Jet2, y salen expuestos pasaportes de Harry, Meghan y ex primeros ministros",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+     "fuente": "The Guardian",
+     "nota": "Pasaportes: BBC"
+    }
+   ]
+  },
+  {
+   "nombre": "IA en X",
+   "items": [
+    {
+     "titular": "TINTERO v0.4.0 trae soporte oficial de Qwen 4 35B-A3B en GPUs de 12 GB; usuarios hablan de 140-200 tok/s en RTX 4070",
+     "url": "https://x.com/SergioGMN/status/2131926722454884601",
+     "fuente": "X (@SergioGMN)",
+     "nota": "También @danimartin2811"
+    },
+    {
+     "titular": "Ya pasa de 350 resultados sobre problemas matemáticos abiertos con Astra 6.3, formalizando en Lean",
+     "url": "https://x.com/aadrivv_/status/2131893416871305691",
+     "fuente": "X (@aadrivv_)"
+    },
+    {
+     "titular": "OpenAI publica una guía de buenas prácticas para GPT-6.3 Astra: menos instrucciones en el prompt",
+     "url": "https://x.com/branfdez_18/status/2131908527455346833",
+     "fuente": "X (@branfdez_18)"
+    },
+    {
+     "titular": "Astra recrea con un solo prompt y unas 20 h el timelapse de los 144 años de obras de la Sagrada Familia",
+     "url": "https://x.com/javilop/status/2131928741072769031",
+     "fuente": "X (@javilop)"
+    },
+    {
+     "titular": "Claude Code Wrapped 2026: /wrapped muestra tus estadísticas del año solo con datos locales",
+     "url": "https://x.com/dani_avila7/status/2131891491920605688",
+     "fuente": "X (@dani_avila7)"
+    },
+    {
+     "titular": "Claude Duet deja anclar un artifact a la barra inferior para abrirlo con un toque",
+     "url": "https://x.com/dani_avila7/status/2131918280977703328",
+     "fuente": "X (@dani_avila7)"
+    }
+   ]
+  }
+ ]
+}
