@@ -2088,5 +2088,95 @@
     "porque": "Señal de enfriamiento del canal en China",
     "fuente": "Benzinga (FT)",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-15",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Nvidia suspende envíos a China de cuatro chips que cumplen los controles de exportación y cancela los del RTX Pro 5500 de diciembre",
+    "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+    "porque": "Recorta otra parte de los ingresos de China, la que aún era legal",
+    "fuente": "Reuters vía CNBC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-15",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "FT: Nvidia da a Amazon hasta 364 días para pagar GPUs y a Meta 90 días",
+    "url": "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876",
+    "porque": "Calidad de los ingresos y conversión a caja",
+    "fuente": "FT vía CNA",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-14",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Senadores de los dos partidos piden a Lutnick revocar las licencias de Nvidia para China y el Sudeste Asiático",
+    "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/",
+    "porque": "Riesgo regulatorio sobre el mercado alcanzable en Asia antes de la comparecencia del 17-dic",
+    "fuente": "Washington Post",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-14",
+    "ticker": "CHTR",
+    "tipo": "soft",
+    "titular": "Spectrum SportsNet deja de pagar a los Lakers (~200 M$ al año) y cerrará el canal",
+    "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-14/spectrum-to-end-lakers-tv-channel",
+    "porque": "Recorte de costes de deportes en vídeo, con riesgo de pleito",
+    "fuente": "LA Times",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-14",
+    "ticker": "SABR",
+    "tipo": "soft",
+    "titular": "SABR cae un 8,65% a 1,69 $ sin noticia propia",
+    "url": "https://stockanalysis.com/stocks/sabr/history/",
+    "porque": "Volatilidad sin catalizador; la tesis de desapalancamiento no cambia",
+    "fuente": "StockAnalysis",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-14",
+    "ticker": "SPGI",
+    "tipo": "soft",
+    "titular": "S&P Global cierra la compra de una participación mayoritaria en Agusto & Co.",
+    "url": "https://press.spglobal.com/2026-12-14-S-P-Global-completes-majority-stake-investment-in-Agusto-Company-Limited,-expanding-Ratings-presence-in-Africas-debt-markets",
+    "porque": "Ampliación del negocio de Ratings en África",
+    "fuente": "IR S&P Global",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-14",
+    "ticker": "Redeia",
+    "tipo": "soft",
+    "titular": "La CNMC insta a REE a recuperar la capacidad de conexión de industrias cerradas",
+    "url": "https://www.eleconomista.es/energia/noticias/14035983/12/26/la-cnmc-insta-a-red-electrica-a-recuperar-la-capacidad-de-conexion-de-las-industrias-que-han-cerrado.html",
+    "porque": "Libera capacidad de red para la demanda nueva",
+    "fuente": "elEconomista",
+    "idioma": "ES"
+  },
+  {
+    "fecha": "2026-12-14",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "El metanero catarí Al Kharsaah, alcanzado por un objeto no identificado en Ormuz",
+    "url": "https://www.nakilat.com/al-kharsaah-vessel-incident-in-the-strait-of-hormuz/",
+    "porque": "Segundo buque catarí tocado en una semana; Brent a 84,78 $",
+    "fuente": "Nakilat",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-15",
+    "ticker": "oro",
+    "tipo": "soft",
+    "titular": "El RBA vendió ~36 t de oro, casi la mitad de sus reservas; la plata cae ~4% a ~42 $",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+    "porque": "Un banco central vendiendo, en contra de la tesis de compras oficiales",
+    "fuente": "RBA",
+    "idioma": "EN"
   }
 ]
