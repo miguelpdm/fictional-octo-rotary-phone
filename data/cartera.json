@@ -349,6 +349,16 @@
       "category": "crypto"
     },
     {
+      "symbol": "WKL.AS",
+      "tv": "EURONEXT:WKL",
+      "yahoo": "WKL.AS",
+      "name": "Wolters Kluwer",
+      "benchmark": "^AEX",
+      "quantity": null,
+      "avgCost": null,
+      "category": "quality"
+    },
+    {
       "symbol": "NFLX",
       "tv": "NASDAQ:NFLX",
       "yahoo": "NFLX",
