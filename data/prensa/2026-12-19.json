@@ -1,0 +1,147 @@
+{
+ "fecha": "2026-12-19",
+ "secciones": [
+  {
+   "nombre": "España",
+   "items": [
+    {
+     "titular": "Las hijas de Zapatero cobraron facturas de 15.000 €/mes de una empresa fantasma, según El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+     "fuente": "El Mundo"
+    },
+    {
+     "titular": "Puigdemont deja el escaño en el Parlament: prefiere «calle» para rearmar el independentismo",
+     "url": "https://www.lavanguardia.com/politica/20261218/11711696/puigdemont-renuncia-escano-parlament.html",
+     "fuente": "La Vanguardia",
+     "nota": "También en El Mundo"
+    },
+    {
+     "titular": "Barones del PSOE piden a Armengol que se postule para liderar el partido",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-19/lideres-territoriales-del-psoe-piden-a-armengol-que-se-postule-para-liderar-el-partido.html",
+     "fuente": "El País"
+    },
+    {
+     "titular": "El alquiler se come más del 40 % de nueve de cada diez salarios de convenio",
+     "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+     "fuente": "El País"
+    }
+   ]
+  },
+  {
+   "nombre": "Internacional",
+   "items": [
+    {
+     "titular": "Luigi Mangione, condenado a 35 años por matar al CEO de UnitedHealthcare",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "fuente": "BBC",
+     "nota": "También FT, Le Monde, El País"
+    },
+    {
+     "titular": "Francia: Lecornu sobrevive a la censura y saca adelante el presupuesto 2027 gracias al RN",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+     "fuente": "Le Monde",
+     "nota": "También WSJ y FT"
+    },
+    {
+     "titular": "Rusia dice que Ucrania ha atacado el puente de Crimea",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "fuente": "BBC"
+    },
+    {
+     "titular": "EE. UU. manda marines a Guantánamo mientras Trump amenaza militarmente a La Habana",
+     "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
+     "fuente": "WSJ"
+    },
+    {
+     "titular": "Japón aprueba un gran aumento del gasto en defensa por una «fuerte sensación de crisis»",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "fuente": "BBC"
+    },
+    {
+     "titular": "Condenado un soldado de EE. UU. por apostar 400.000 $ en Polymarket a la caída de Maduro",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "fuente": "BBC",
+     "nota": "También FT y Reuters"
+    }
+   ]
+  },
+  {
+   "nombre": "Economía y mercados",
+   "items": [
+    {
+     "titular": "El Gobierno meterá los blindajes económicos pendientes en un decreto de «medidas urgentes» el lunes, con el impuesto a la banca",
+     "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+     "fuente": "El País",
+     "nota": "La Vanguardia: el impuesto a la banca sale con el sector en contra"
+    },
+    {
+     "titular": "Wall Street encadena subidas y cierra la semana en verde",
+     "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+     "fuente": "FT",
+     "nota": "También WSJ"
+    },
+    {
+     "titular": "CoreWeave sostiene el boom de la IA: ¿y si se cae?",
+     "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+     "fuente": "NYT"
+    }
+   ]
+  },
+  {
+   "nombre": "Tecnología e IA",
+   "items": [
+    {
+     "titular": "Multa récord de 1.900 M€ de la UE a TikTok por su diseño «tipo tragaperras»",
+     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+     "fuente": "The Guardian"
+    },
+    {
+     "titular": "HSBC impide que los agentes de IA accedan a las cuentas de sus clientes",
+     "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+     "fuente": "The Guardian"
+    },
+    {
+     "titular": "Así decidió Google llevar su IA a los niños en los colegios",
+     "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+     "fuente": "NYT"
+    }
+   ]
+  },
+  {
+   "nombre": "IA en X",
+   "items": [
+    {
+     "titular": "Anthropic bloqueará desde el próximo Opus la investigación de pretraining de LLM, con fallback a un Claude anterior",
+     "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+     "fuente": "@Sam_McCandlish",
+     "nota": "Reuters también informa de más salvaguardas de Claude en investigación de IA"
+    },
+    {
+     "titular": "OpenAI lanza GPT-Live-1.2, modelo full-duplex que escucha, habla y ve a la vez",
+     "url": "https://x.com/minchoi/status/2134144407817314610",
+     "fuente": "@minchoi"
+    },
+    {
+     "titular": "Alexandr Wang presenta Muse Glimmer 1.5, modelo abierto de 30B que corre en local en Mac",
+     "url": "https://x.com/alexandr_wang/status/2134033542409601057",
+     "fuente": "@alexandr_wang"
+    },
+    {
+     "titular": "«Skills over MCP» ya disponible para todos en Claude Code v2.1.353+",
+     "url": "https://x.com/dani_avila7/status/2134049289131147427",
+     "fuente": "@dani_avila7"
+    },
+    {
+     "titular": "T3 Code 0.1.17: más de 2.500 cambios en 6 días",
+     "url": "https://x.com/theo/status/2134132514877030684",
+     "fuente": "@theo"
+    },
+    {
+     "titular": "TLA-ts: explora todos los caminos de tu código para revisar tests cuando lo escribe la IA",
+     "url": "https://x.com/FaztTech/status/2134051723152945572",
+     "fuente": "@FaztTech"
+    }
+   ]
+  }
+ ]
+}
