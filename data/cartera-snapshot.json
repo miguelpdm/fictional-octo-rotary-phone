@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:12:19.986325+00:00",
+  "updatedAt": "2026-12-21T23:32:07.509241+00:00",
   "source": "yahoo-finance-chart",
   "delayNote": "Snapshot de Yahoo vía GitHub Actions (~30 min). Las cotizaciones en vivo de la página usan TradingView (~15 min).",
   "quotes": {
@@ -8183,19 +8183,19 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 44962.06,
+      "price": 44821.93,
       "previousClose": 44806.80078125,
-      "change": 155.25921874999767,
-      "changePct": 0.3465081551079361,
+      "change": 15.129218750000291,
+      "changePct": 0.03376545186491269,
       "currency": "USD",
       "exchange": "CCC",
       "timezone": "UTC",
       "dayHigh": 46405.54,
       "dayLow": 44560.49,
-      "volume": 21356201984,
+      "volume": 21005895680,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
-      "regularMarketTime": 1797894737,
+      "regularMarketTime": 1797895922,
       "spark": [
         {
           "t": 1797886800,
@@ -8303,11 +8303,27 @@
         },
         {
           "t": 1797894600,
-          "v": 45000.6015625
+          "v": 44957.2890625
         },
         {
-          "t": 1797894737,
-          "v": 44962.05859375
+          "t": 1797894900,
+          "v": 45006.71875
+        },
+        {
+          "t": 1797895200,
+          "v": 44985.171875
+        },
+        {
+          "t": 1797895500,
+          "v": 44875.01953125
+        },
+        {
+          "t": 1797895800,
+          "v": 44829.05859375
+        },
+        {
+          "t": 1797895922,
+          "v": 44821.9296875
         }
       ],
       "source": "yahoo-chart"
