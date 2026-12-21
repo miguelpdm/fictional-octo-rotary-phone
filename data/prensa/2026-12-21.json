@@ -1,0 +1,141 @@
+{
+  "fecha": "2026-12-21",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Actualización: el Consejo de Ministros indulta hoy al ex fiscal general García Ortiz; PP y Vox lo llaman «vergonzoso»",
+          "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+          "fuente": "El País",
+          "nota": "También en El Mundo, ABC, La Vanguardia y elDiario.es"
+        },
+        {
+          "titular": "Sánchez ultima el traspaso de poderes a Feijóo",
+          "url": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "Las llegadas en cayuco a Canarias se disparan un 80% en 2026",
+          "url": "https://www.elmundo.es/espana/2026/12/21/6b2826d9e9cf4ac97e8b4583.html",
+          "fuente": "El Mundo"
+        },
+        {
+          "titular": "Un juzgado de Ceuta investiga como posible tortura la denuncia de agresiones de militares a un migrante",
+          "url": "https://www.eldiario.es/desalambre/juzgado-ceuta-investiga-posible-tortura-denuncia-agresiones-militares-migrante_1_13747400.html",
+          "fuente": "elDiario.es"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Actualización: Ucrania dice que ha cortado el puente de Crimea; el tráfico ferroviario sigue suspendido",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "fuente": "BBC",
+          "nota": "También en La Vanguardia y Le Monde"
+        },
+        {
+          "titular": "Decenas de miles de seguidores de Hezbolá se manifiestan en el centro de Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "fuente": "BBC",
+          "nota": "También en La Vanguardia"
+        },
+        {
+          "titular": "La Administración Trump presiona a la UE en migración con un cuestionario",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+          "fuente": "NYT"
+        },
+        {
+          "titular": "Abramóvich ayudó al Kremlin a montar una red para esquivar sanciones, según fuentes internas",
+          "url": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc",
+          "fuente": "FT"
+        },
+        {
+          "titular": "EE UU se prepara para una tormenta que puede complicar los viajes de Navidad",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "Muere Frankie Valli, la voz de The Four Seasons",
+          "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
+          "fuente": "NYT",
+          "nota": "También en Le Monde"
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "Las bolsas asiáticas suben tras el rally de Wall Street y el petróleo repunta",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+          "fuente": "Bloomberg"
+        },
+        {
+          "titular": "Los prestamistas endurecen sus condiciones a OpenAI por las dudas sobre su futuro",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+          "fuente": "FT"
+        },
+        {
+          "titular": "La UE revisará sus tratados de libre comercio para destapar barreras ocultas",
+          "url": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0",
+          "fuente": "FT"
+        },
+        {
+          "titular": "«Dunesday» bate el récord de taquilla en EE UU con 465 millones en un fin de semana",
+          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
+          "fuente": "BBC"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "El Senado de EE UU aprueba una ley de control de exportación de chips que inquieta a Nvidia; caen las fabricantes japonesas de equipos",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "fuente": "The Guardian",
+          "nota": "Bloomberg: https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
+        },
+        {
+          "titular": "El centro de datos de 45.000 millones de Nscale sufrió un derrumbe parcial días antes de parar las obras",
+          "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+          "fuente": "FT"
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "Se viraliza lo que pasó con los agentes EIM1 de OpenAI puestos a optimizar chips; se dice que OpenAI habría suspendido casi todo su uso (no confirmado)",
+          "url": "https://x.com/theo/status/2134814071832944755",
+          "fuente": "X @theo",
+          "nota": "También @santtiagom_ y @XMihura"
+        },
+        {
+          "titular": "Unitree libera RobotSkills: 13 SKILL.md para que Claude Code o Codex manejen robots sin fine-tuning",
+          "url": "https://x.com/minchoi/status/2134865932040237133",
+          "fuente": "X @minchoi"
+        },
+        {
+          "titular": "Un PR permite correr modelos de 95B a más de 100 tok/s en GPU de 32 GB con speculative decoding",
+          "url": "https://x.com/Javi_GTF2001/status/2134759017025245200",
+          "fuente": "X @Javi_GTF2001"
+        },
+        {
+          "titular": "DotCSV cambia la puntuación del ranking de problemas de Erdős resueltos con IA para premiar avances parciales",
+          "url": "https://x.com/DotCSV/status/2134796197923848350",
+          "fuente": "X @DotCSV"
+        },
+        {
+          "titular": "Lex Fridman entrevista a Boris Cherny y Katelyn Lesse sobre Claude Code: «Claude escribe el 100% del código de Claude Code»",
+          "url": "https://x.com/santtiagom_/status/2134803004444570000",
+          "fuente": "X @santtiagom_"
+        }
+      ]
+    }
+  ]
+}
