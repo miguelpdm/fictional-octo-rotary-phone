@@ -2378,5 +2378,65 @@
     "porque": "Escalada fuerte que reintroduce prima geopolítica, sin corte efectivo de flujos en Ormuz",
     "fuente": "CNBC",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-20",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "El Senado de EE. UU. aprueba por unanimidad los proyectos de control de exportación de chips IA (AI Overwatch, Chip Security, MATCH Act); pasan a la Cámara",
+    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "porque": "Más rastreo y restricciones a exportaciones a China y terceros países: coste de cumplimiento y riesgo de ventas",
+    "fuente": "CNBC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-21",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Singapur nombra un inspector para investigar a Megaspeed y tres sociedades vinculadas; la fiscalía podría actuar en días",
+    "url": "https://www.straitstimes.com/singapore/inspector-to-be-appointed-to-investigate-megaspeed-related-companies-spore-says",
+    "porque": "Megaspeed está en el centro del desvío de chips a China; más frente legal y reputacional para Nvidia",
+    "fuente": "The Straits Times",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-18",
+    "ticker": "HIMS",
+    "tipo": "soft",
+    "titular": "Hims & Hers añade Glemway de Novo, recién aprobado por la FDA; envíos a principios de enero, desde 149 $/mes",
+    "url": "https://news.hims.com/newsroom/hims-hers-adds-novos-glemway-r-to-weight-loss-offering-following-fda-approval",
+    "porque": "Amplía el catálogo de marca de Novo para el relanzamiento del 1T27",
+    "fuente": "Hims & Hers newsroom",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-18",
+    "ticker": "SPGI",
+    "tipo": "soft",
+    "titular": "Una caída de iPreo (S&P Global Market Intelligence) paraliza las subastas de bonos municipales",
+    "url": "https://nypost.com/2026/12/18/business/municipal-bond-market-effectively-shut-down-due-to-glitch-its-administrator-is-staying-tight-lipped/",
+    "porque": "Riesgo operativo y reputacional en Market Intelligence",
+    "fuente": "NY Post",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-17",
+    "ticker": "BKNG",
+    "tipo": "soft",
+    "titular": "Booking.com avisa de una brecha en un proveedor externo de verificación de identidad; sus sistemas no se vieron afectados",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "porque": "Riesgo reputacional y de privacidad, de momento acotado",
+    "fuente": "BleepingComputer",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-20",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "Un granelero y un petrolero alcanzados por proyectiles en Ormuz y un dron contra un petrolero frente a Irak",
+    "url": "https://www.tradewindsnews.com/casualties/bulker-and-tanker-hit-within-90-minutes-in-strait-of-hormuz/2-1-2091583",
+    "porque": "Sigue la escalada contra buques en el Golfo; prima de riesgo en el Brent",
+    "fuente": "TradeWinds / UKMTO",
+    "idioma": "EN"
   }
 ]
