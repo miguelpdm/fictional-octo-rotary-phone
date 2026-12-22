@@ -1979,7 +1979,7 @@
     "fuente": "Kitco / Reserva Federal",
     "idioma": "EN"
   },
-{
+  {
     "fecha": "2026-12-10",
     "ticker": "NVDA",
     "tipo": "duro",
@@ -2179,7 +2179,7 @@
     "fuente": "RBA",
     "idioma": "EN"
   },
-{
+  {
     "fecha": "2026-12-15",
     "ticker": "ACN",
     "tipo": "duro",
@@ -2437,6 +2437,86 @@
     "url": "https://www.tradewindsnews.com/casualties/bulker-and-tanker-hit-within-90-minutes-in-strait-of-hormuz/2-1-2091583",
     "porque": "Sigue la escalada contra buques en el Golfo; prima de riesgo en el Brent",
     "fuente": "TradeWinds / UKMTO",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-21",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "La Cámara aprueba 331-0 el paquete de control de exportación de chips de IA (S. 6088: AI Overwatch Act, Chip Security Act y MATCH Act) y lo envía a Trump",
+    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "porque": "Completa el trámite legislativo tras el Senado: prohíbe licencias de chips Blackwell avanzados a China, impone rastreo de ubicación y endurece sanciones, elevando costes de cumplimiento y riesgo en ventas asiáticas.",
+    "fuente": "CNBC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Exclusiva Reuters: ByteDance, Alibaba y Tencent se comprometen a comprar >2 millones de chips de IA Crescent Island de Intel (>20.000 M$) tras suspender Nvidia el RTX Pro 5500 en China",
+    "url": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
+    "porque": "Aunque no hay pedidos firmes y la producción apunta a 2027, muestra que un rival directo empieza a capturar la demanda china desatendida por Nvidia, erosionando su TAM en China.",
+    "fuente": "Reuters vía Investing.com",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-21",
+    "ticker": "NVDA",
+    "tipo": "soft",
+    "titular": "Schumer, Warren, Cantwell y Schiff piden al DOJ investigar y bloquear por antimonopolio la compra de Hugging Face (~13.000 M$)",
+    "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+    "porque": "Eleva la presión antimonopolio sobre una adquisición clave en modelos abiertos justo antes del nuevo Congreso demócrata del 3-ene, aunque de momento es presión política y no acción del DOJ.",
+    "fuente": "Senado de EE. UU.",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-21",
+    "ticker": "WKL.AS",
+    "tipo": "soft",
+    "titular": "Amplía su alianza con Doximity para integrar revistas médicas en Ask y abrir una prueba de UpToDate Expert AI a todos los usuarios",
+    "url": "https://www.wolterskluwer.com/en/news/doximity-wolters-kluwer-expand-partnership-uptodate-ask-answers",
+    "porque": "Refuerza la distribución comercial y la monetización de IA clínica en Health, clave para sostener el crecimiento orgánico >=4% exigido por la tesis.",
+    "fuente": "Wolters Kluwer IR",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-21",
+    "ticker": "WKL.AS",
+    "tipo": "soft",
+    "titular": "Actualiza su aviso por incidente de ciberseguridad (21:21 CET): sin indicios de ransomware ni movimiento lateral a terceros; sigue evaluando alcance",
+    "url": "https://www.wolterskluwer.com/en/incident-november-2026",
+    "porque": "Riesgo operativo y reputacional aún abierto mientras evalúan si hubo datos afectados, aunque acotado al descartarse ransomware y propagación a clientes.",
+    "fuente": "Wolters Kluwer IR",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-21",
+    "ticker": "CHTR",
+    "tipo": "soft",
+    "titular": "Los Lakers envían litigation hold a Charter y Spectrum SportsNet alegando mandato a Raine Group por >1.000 M$; CHTR cae -4,89% a 174,92 $",
+    "url": "https://nypost.com/2026/12/21/sports/lakers-litigation-hold-charter-communications-spectrum/",
+    "porque": "Escala al terreno judicial la salida del contrato de ~200 M$/año (hasta 2031-32) ya comunicada el 15-dic.",
+    "fuente": "NY Post / California Post",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "Ataque hutí al puerto saudí de Jazan (1 muerto, operativa intacta) compensado por salto del 16,5% en exportaciones saudíes de crudo en octubre hasta 6,27 Mb/d (JODI); Brent ~90,73 $",
+    "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+    "porque": "Doble señal contrapuesta: los ataques alcanzan infraestructura portuaria saudí en el mar Rojo, pero el rebote de exportaciones vía Este-Oeste frena la prima geopolítica.",
+    "fuente": "CNBC / Reuters",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "oro",
+    "tipo": "soft",
+    "titular": "El oro cae a mínimos de casi tres semanas (~3.615 $/oz) y la plata hacia ~42 $/oz (SILV) al descontar un 85% de probabilidad de subida de la Fed en enero",
+    "url": "https://www.cnbc.com/2026/12/22/gold-price-today-federal-reserve-metals.html",
+    "porque": "Los tipos reales al alza y el bono a 10 años sobre el 5% elevan el coste de oportunidad a corto plazo de los metales preciosos.",
+    "fuente": "CNBC / Reuters",
     "idioma": "EN"
   }
 ]
