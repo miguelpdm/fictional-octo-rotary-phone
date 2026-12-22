@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-12-22",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Lotería de Navidad: el sorteo reparte hoy 2.870 millones de euros, con siete series más",
+          "url": "https://elpais.com/loteria-de-navidad/2026-12-22/todo-listo-para-la-loteria-de-navidad-que-reparte-hoy-2870-millones.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "Actualización: PP y Vox cierran su primer pacto nacional para que el PP presida el Congreso y el Senado",
+          "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+          "fuente": "La Vanguardia",
+          "nota": "Sigue en el aire si Vox entrará en el Gobierno; también en El Mundo y elDiario.es."
+        },
+        {
+          "titular": "Actualización: el indulto a García Ortiz dispara la tensión en el traspaso de poderes e indigna al Supremo",
+          "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+          "fuente": "El País",
+          "nota": "Moncloa defiende la medida mientras magistrados del Supremo la tachan de «aberración» (El Mundo, ABC)."
+        },
+        {
+          "titular": "La vivienda es ya la principal preocupación del 55 % de los españoles, el triple que la media europea",
+          "url": "https://www.elmundo.es/economia/2026/12/22/6b290588fdddffb1468b4584.html",
+          "fuente": "El Mundo"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Ataques israelíes en Gaza dejan siete muertos tras la reunión de Eisenkot con la Junta de Paz",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "Macron pide en el Líbano desplegar una nueva misión multinacional para relevar a la Finul",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
+          "fuente": "Le Monde"
+        },
+        {
+          "titular": "Marco Rubio deja en el aire su candidatura a las primarias republicanas de 2028",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html",
+          "fuente": "Le Monde"
+        },
+        {
+          "titular": "Anglo American cierra una mina de cobre en Chile tras un vertido tóxico al río Mapocho",
+          "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a",
+          "fuente": "Financial Times",
+          "nota": "También cubierto por The Guardian."
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "El euro encara su mayor caída anual en más de una década",
+          "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602",
+          "fuente": "Financial Times"
+        },
+        {
+          "titular": "El gas europeo se desploma al suavizarse las temperaturas y alejarse el miedo a cortes de suministro",
+          "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f",
+          "fuente": "Financial Times"
+        },
+        {
+          "titular": "España asume casi un tercio de todo el gasto fiscal europeo contra la crisis energética en 2026",
+          "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "La bolsa india borra todas las pérdidas del año gracias al «anti-AI trade»",
+          "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602",
+          "fuente": "Financial Times"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "Actualización: la Cámara de Representantes de EE. UU. aprueba por unanimidad endurecer el veto a exportar chips de IA y Pekín convoca a sus fabricantes",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+          "fuente": "The New York Times",
+          "nota": "El FT y la BBC detallan el impacto en Nvidia y la reunión urgente de China con sus fabricantes de semiconductores."
+        },
+        {
+          "titular": "Un investigador de Google dimite y tacha la carrera de la IA de «apuesta insensata»",
+          "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+          "fuente": "The New York Times"
+        },
+        {
+          "titular": "El CEO de Microsoft acusa a los laboratorios de IA de crear una crisis de ciberseguridad y luego vender la solución",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "fuente": "TechCrunch",
+          "nota": "En paralelo, OpenAI relaja restricciones para profesionales de ciberseguridad y el FT reporta récord de ciberataques con IA a la banca británica."
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "Anthropic anuncia Claude Opus 5.6 y Claude Sonnet 5.6 para programación, análisis y diseño",
+          "url": "https://x.com/claudeai/status/2135097185549070631",
+          "fuente": "X (@claudeai)",
+          "nota": "Ya aparecen en Claude Code 2.1.354 y Bedrock (@minchoi)."
+        },
+        {
+          "titular": "Primeros benchmarks: Claude Opus 5.6 lidera Terminal-Bench 4.1 con un 73,0 %, por delante de Fable 5.2 (68,0 %) y GPT-6.3 Astra (67,3 %)",
+          "url": "https://x.com/minchoi/status/2135124328073363538",
+          "fuente": "X (@minchoi)"
+        },
+        {
+          "titular": "Debate sobre CLAUDE.md con Opus 5.6: frente a las quejas por su lentitud y la idea de borrarlo, defienden que sigue siendo clave en repos no preparados para agentes",
+          "url": "https://x.com/dani_avila7/status/2135231631598166474",
+          "fuente": "X (@dani_avila7)",
+          "nota": "En respuesta a la reacción inicial de @theo."
+        },
+        {
+          "titular": "Pi Roam (pi.dev/roam), el nuevo lanzamiento de @pidotdev, destaca como «software maleable e interactivo» para flujos de trabajo",
+          "url": "https://x.com/NickSpisak_/status/2135197980244287583",
+          "fuente": "X (@NickSpisak_)"
+        },
+        {
+          "titular": "Los eventos de MCP apuntan a transformar las interfaces de agentes en 2027 hacia paneles gestionados por agentes persistentes",
+          "url": "https://x.com/dani_avila7/status/2135208678206681280",
+          "fuente": "X (@dani_avila7)"
+        }
+      ]
+    }
+  ]
+}
