@@ -2518,5 +2518,55 @@
     "porque": "Los tipos reales al alza y el bono a 10 años sobre el 5% elevan el coste de oportunidad a corto plazo de los metales preciosos.",
     "fuente": "CNBC / Reuters",
     "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "S&P Global Ratings rebaja el rating de Nvidia de AA a AA- con perspectiva negativa por posibles infracciones de exportación y deficiencias de supervisión ejecutiva",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+    "porque": "Primer golpe formal de una agencia de rating a la gobernanza y el crédito de Nvidia; cuestiona el supuesto de balance blindado y deja abierta otra rebaja si las pesquisas dañan su negocio.",
+    "fuente": "CNBC",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-23",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "NYT: inteligencia de EE. UU. halló chips Nvidia Jetson Orin y Jetson Thor en drones iraníes usados contra tropas estadounidenses en Oriente Medio",
+    "url": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html",
+    "porque": "Eleva la presión política y de seguridad nacional en Washington justo cuando el paquete de controles de exportación espera firma presidencial y S&P vigila infracciones de exportación.",
+    "fuente": "The Independent / NYT",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Trump duda en firmar la ley de control de exportación de chips IA (S. 6088) y avisa al WSJ de que podría hundir muy sustancialmente las acciones de chips",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+    "porque": "Introduce posibilidad de veto o retoque frente a la ley aprobada 331-0 en la Cámara y por unanimidad en el Senado, aunque ese margen permitiría al Congreso anular un veto.",
+    "fuente": "Yahoo Finance / WSJ",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "NVDA",
+    "tipo": "soft",
+    "titular": "Jensen Huang detalla en No Priors una reforma de cumplimiento (retener propiedad de ciertos chips IA, nombrar CCO y fichar veteranos de inteligencia) y un equipo interino de crisis",
+    "url": "https://www.cnbctv18.com/technology/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-control-leaks-20059134.htm",
+    "porque": "Muestra respuesta operativa en trazabilidad y sucesión (y abre vía de alquiler recurrente), aunque el doble reporte del CCO a Huang y al consejo mantiene dudas de independencia.",
+    "fuente": "CNBC TV18 / Reuters",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-22",
+    "ticker": "BRNT",
+    "tipo": "soft",
+    "titular": "Un petrolero con bandera de Panamá es alcanzado en Basora (Irak) e Irán afirma que otros dos chocaron con minas en Ormuz; el Brent supera los 93 $/bbl",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+    "porque": "Nuevo catalizador físico que extiende los ataques al principal puerto exportador iraquí y reactiva la prima geopolítica del crudo pese al repunte de exportaciones saudíes.",
+    "fuente": "The National / Reuters",
+    "idioma": "EN"
   }
 ]
