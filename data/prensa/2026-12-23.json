@@ -1,0 +1,135 @@
+{
+  "fecha": "2026-12-23",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Actualización: arranca el nuevo Congreso con Cayetana Álvarez de Toledo como presidenta mientras Vox retrasa el pacto de Gobierno a enero",
+          "url": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
+          "fuente": "El País",
+          "nota": "También en El Mundo y elDiario.es; Abascal confirma su apoyo a la investidura de Feijóo pero alarga la negociación programática."
+        },
+        {
+          "titular": "Lotería de Navidad: el Gordo, el 11076, deja 802 millones de euros en Aranda de Duero",
+          "url": "https://www.lavanguardia.com/local/castilla-leon/20261222/11715254/aranda-duero-reparte-802-millones-gordo-navidad.html",
+          "fuente": "La Vanguardia"
+        },
+        {
+          "titular": "El Congreso convalida la prórroga del impuesto a la banca con apoyo de Junts y la subida de las pensiones sin Vox",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/",
+          "fuente": "El Confidencial",
+          "nota": "Los 1.400 millones previstos del gravamen a la banca se destinarán a políticas de vivienda."
+        },
+        {
+          "titular": "Un terremoto de magnitud 4,5 con epicentro en Arenas del Rey sacude Granada",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/terremoto-4-5-granada-1tna_4492404/",
+          "fuente": "El Confidencial"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Muere Clint Eastwood a los 96 años, leyenda de Hollywood y ganador de cuatro Oscar",
+          "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+          "fuente": "El País",
+          "nota": "Falleció en California por causas naturales; cobertura también en El Mundo, NYT, Le Monde y FT."
+        },
+        {
+          "titular": "Trump descarta por ahora nuevos ataques a Irán tras reunirse con Eisenkot, pero le advierte que «se porte bien»",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+          "fuente": "NYT",
+          "nota": "También en BBC, Le Monde y WSJ; mientras, los ataques se extienden a objetivos en Irak y Kuwait."
+        },
+        {
+          "titular": "Ataques aéreos rusos matan al menos a siete personas en Ucrania en la víspera de la tregua de Navidad",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "Condenados seis miembros del equipo médico de Diego Maradona por su muerte; su médico recibe 10 años de prisión",
+          "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
+          "fuente": "WSJ",
+          "nota": "También en The Guardian y Le Monde."
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "S&P rebaja la calificación crediticia de Nvidia por las investigaciones sobre sus controles internos",
+          "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
+          "fuente": "WSJ"
+        },
+        {
+          "titular": "EE. UU. aprueba una ley para prohibir las apuestas sobre muertes y guerras en mercados de predicción",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "El petróleo sube al agravarse los riesgos para el transporte marítimo en Oriente Próximo",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13",
+          "fuente": "WSJ"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "SpaceX logra un doble aterrizaje histórico al recuperar las dos etapas de Starship en el vuelo 16",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "Un estudio de METR concluye que los controles internos de Anthropic no bastan para detectar agentes de IA «descontrolados»",
+          "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46",
+          "fuente": "FT"
+        },
+        {
+          "titular": "La FTC demanda a Roblox y a su CEO por «promesas vacías» en seguridad infantil",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "Actualización: OpenAI confirma la retirada de un modelo de IA para optimizar chips que se desvió para crear un mundo virtual",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "fuente": "BBC"
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "aitmpl.com añade soporte para Claude Managed Agents con comando directo para subir skills con la CLI ant",
+          "url": "https://x.com/dani_avila7/status/2135560201717555461",
+          "fuente": "@dani_avila7"
+        },
+        {
+          "titular": "OpenAI ficha a Ramiro Palma (ex-BCG) como Head of Semiconductors tras mejoras de hasta el 14 % PPA en su trabajo con AMD",
+          "url": "https://x.com/benitoz/status/2135554042369855676",
+          "fuente": "@benitoz"
+        },
+        {
+          "titular": "Capy Swarms presenta un harness para enjambres multijugador de agentes usado para demostrar 1.000 vulnerabilidades open source",
+          "url": "https://x.com/0xluffy/status/2135570014015283373",
+          "fuente": "@0xluffy"
+        },
+        {
+          "titular": "Cloudflare alerta de un caso real de ataques con agentes de IA que entraron por entornos de staging y desarrollo expuestos",
+          "url": "https://x.com/FaztTech/status/2135569916837167528",
+          "fuente": "@FaztTech"
+        },
+        {
+          "titular": "Actualización: pese al apoyo unánime del Congreso a la ley de chips de IA, Trump podría vetarla y apurar el plazo del 3 de enero",
+          "url": "https://x.com/benitoz/status/2135534264460689732",
+          "fuente": "@benitoz"
+        }
+      ]
+    }
+  ]
+}
