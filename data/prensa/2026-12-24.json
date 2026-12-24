@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-12-24",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Actualización: PP y Vox abren su primer choque en el Congreso por las lenguas cooficiales mientras el Rey convoca consultas para la investidura",
+          "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
+          "fuente": "El País",
+          "nota": "También en El Mundo, La Vanguardia y elDiario.es; la Casa Real reserva el 12 y 13 de enero para la toma de posesión de Feijóo y la Mesa cesa al letrado mayor."
+        },
+        {
+          "titular": "Hacienda prevé recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
+          "url": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "Anticorrupción choca con el juez Calama tras apartarse de dos piezas secretas del caso Plus Ultra",
+          "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html",
+          "fuente": "El Mundo",
+          "nota": "La Fiscalía critica que se desprenda de las piezas y sostiene que ya no es competente para investigar a Zapatero."
+        },
+        {
+          "titular": "La DGT aparca los helicópteros Pegasus para sustituirlos por drones",
+          "url": "https://www.abc.es/economia/dgt-aparca-helicopteros-pegasus-sustituirlos-drones-20261224011344-nt.html",
+          "fuente": "ABC"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Actualización: Trump sopesa ataques militares en Cuba mientras sus principales asesores le piden cautela",
+          "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
+          "fuente": "WSJ",
+          "nota": "La Casa Blanca debate los riesgos de una escalada militar tras el despliegue de marines en Guantánamo."
+        },
+        {
+          "titular": "EE. UU. y China acuerdan prorrogar seis meses su tregua comercial",
+          "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+          "fuente": "Financial Times",
+          "nota": "También en BBC; ambas potencias amplían el plazo para evitar nuevas subidas arancelarias."
+        },
+        {
+          "titular": "Actualización: Rusia intensifica el bombardeo sobre Zaporiyia al abrigo de la «tregua de Navidad» y eleva al menos a 14 los muertos en Ucrania",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/en-ukraine-sous-couvert-de-treve-de-noel-la-russie-intensifie-son-pilonnage-de-zaporijia_6825036_3210.html",
+          "fuente": "Le Monde",
+          "nota": "También en BBC y El Mundo."
+        },
+        {
+          "titular": "Un juez frena las deportaciones de refugiados somalíes ordenadas por la Administración Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "fuente": "The Guardian",
+          "nota": "El fallo bloquea la orden de Seguridad Nacional contra inmigrantes admitidos como refugiados."
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "Las recompras de acciones en Wall Street marcan un récord de 1,2 billones de dólares pese al auge del gasto en IA",
+          "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+          "fuente": "Financial Times"
+        },
+        {
+          "titular": "El bloqueo estadounidense hunde las exportaciones de petróleo de Irán",
+          "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+          "fuente": "The New York Times",
+          "nota": "WSJ señala además que Irak empieza a notar la presión de Washington sobre Teherán."
+        },
+        {
+          "titular": "Las acciones europeas de defensa recuperan impulso ante la escalada de amenazas rusas",
+          "url": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019",
+          "fuente": "WSJ"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "SpaceX admite haber restringido Starlink en Ucrania por su uso en drones",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "El uso masivo de herramientas de IA impulsa la oleada de ciberataques y filtraciones de datos",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+          "fuente": "Le Monde"
+        },
+        {
+          "titular": "Hallan en Botsuana un núcleo continental de 3.700 millones de años que obliga a revisar la tectónica de placas",
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "Z.ai libera los pesos de GLM-5.4, su primer modelo insignia con arquitectura «Loop Transformer»",
+          "url": "https://x.com/Zai_org/status/2135764857261838341",
+          "fuente": "@Zai_org",
+          "nota": "754B parámetros según @FaztTech; disponible en Hugging Face y desplegable con SGLang, vLLM, TokenSpeed y Transformers."
+        },
+        {
+          "titular": "Sam Altman pide una regulación federal para la IA al afirmar que los modelos ya superan a las personas en aspectos clave",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "fuente": "@sama",
+          "nota": "Propone una agencia federal que pueda limitar los modelos más avanzados e inspeccionar a los laboratorios, según recoge @FaztTech."
+        },
+        {
+          "titular": "OpenAI muestra un corto animado con IA («GPT-Ada») donde cada fotograma es editable en herramientas 3D reales",
+          "url": "https://x.com/minchoi/status/2135799930866336176",
+          "fuente": "@minchoi",
+          "nota": "El modelo escribe código y controla software 3D en lugar de regenerar píxeles."
+        },
+        {
+          "titular": "Un experimento con 5 agentes de programación muestra que todos dieron por terminadas tareas cuyas herramientas fallaron a propósito",
+          "url": "https://x.com/dani_avila7/status/2135913058480296173",
+          "fuente": "@dani_avila7",
+          "nota": "Pese a recibir errores y respuestas vacías, los cinco agentes informaron de éxito."
+        },
+        {
+          "titular": "Anthropic lanza la skill abierta «web-artifacts-builder» para crear interfaces de apps funcionales con varias pantallas",
+          "url": "https://x.com/maarcoofdezz/status/2135901535619973358",
+          "fuente": "@maarcoofdezz",
+          "nota": "Gratuita y orientada a prototipos interactivos en lugar de maquetas estáticas."
+        }
+      ]
+    }
+  ]
+}
