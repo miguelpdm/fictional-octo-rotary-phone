@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T04:32:02.280632+00:00",
+  "updatedAt": "2026-12-24T12:02:53.643818+00:00",
   "indices": [
     {
       "name": "IBEX 35",
       "symbol": "^IBEX",
-      "price": 19464.3,
-      "change": 164.20000000000073,
-      "changePct": 0.8507727939233514,
+      "price": 19528.7,
+      "change": 64.40000000000146,
+      "changePct": 0.3308621424865084,
       "currency": "EUR"
     },
     {
@@ -44,9 +44,9 @@
     {
       "name": "VIX (miedo)",
       "symbol": "^VIX",
-      "price": 15.68,
-      "change": -1.6700000000000017,
-      "changePct": -9.62536023054756,
+      "price": 15.57,
+      "change": -0.10999999999999943,
+      "changePct": -0.7015306122448943,
       "currency": "USD"
     }
   ],
