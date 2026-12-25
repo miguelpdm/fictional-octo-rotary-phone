@@ -1,0 +1,142 @@
+{
+  "fecha": "2026-12-25",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Felipe VI pide en su mensaje de Navidad superar la división política, alerta del deterioro de algunos servicios públicos y reclama proteger los derechos básicos de los inmigrantes",
+          "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+          "fuente": "El País",
+          "nota": "También en El Mundo, ABC, La Vanguardia y elDiario.es."
+        },
+        {
+          "titular": "Actualización: nueve consultas con el Rey activan la cuenta atrás de la investidura, con el pacto PP-Vox aparcado hasta después de Reyes y posible debate la semana del 11 de enero",
+          "url": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html",
+          "fuente": "La Vanguardia",
+          "nota": "También en El País; el PSOE estudia recurrir al TC si se vetan las lenguas cooficiales en el Congreso."
+        },
+        {
+          "titular": "Las comunidades autónomas que aplican topes al alquiler buscan vías para blindar la medida ante el cambio de ciclo político",
+          "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+          "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+          "fuente": "El País"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Actualización: la tregua navideña en Ucrania aguanta en líneas generales en su arranque, entre máxima alerta en el frente y el llamamiento del Papa a la paz",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "fuente": "NYT",
+          "nota": "También en BBC y Le Monde."
+        },
+        {
+          "titular": "Al menos 21 muertos en un atentado suicida durante un funeral en Pakistán",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+          "fuente": "NYT",
+          "nota": "También en BBC."
+        },
+        {
+          "titular": "Actualización: Trump enfría la opción militar en Cuba ante la falta de petróleo en la isla, mientras los demócratas anuncian su oposición a cualquier ataque",
+          "url": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html",
+          "fuente": "La Vanguardia",
+          "nota": "También en Financial Times."
+        },
+        {
+          "titular": "Bangladés refuerza la seguridad tras anunciar la ex primera ministra exiliada Sheikh Hasina que volverá en cualquier momento",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+          "fuente": "NYT",
+          "nota": "También en BBC."
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "Wall Street cierra al alza en Nochebuena y las bolsas europeas tocan máximos de cinco semanas impulsadas por la tregua comercial EE. UU.-China y los gigantes tecnológicos",
+          "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+          "fuente": "Reuters"
+        },
+        {
+          "titular": "La cúpula global de KPMG aprueba un rescate financiero para su filial australiana, golpeada por varios escándalos",
+          "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652",
+          "fuente": "FT"
+        },
+        {
+          "titular": "La ofensiva de los coches eléctricos chinos llega también a las marcas europeas de alta gama",
+          "url": "https://elpais.com/economia/2026-12-25/la-competencia-de-los-coches-electricos-chinos-alcanza-tambien-a-las-marcas-de-alta-gama.html",
+          "fuente": "El País"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "Actualización: Trump afirma que aprobará nuevas restricciones al acceso chino a chips avanzados de IA, mientras el NYT destapa el papel de Super Micro en el contrabando de chips de Nvidia",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "fuente": "The Guardian",
+          "nota": "También en FT y NYT."
+        },
+        {
+          "titular": "Actualización: OpenAI reanuda el uso interno de su modelo experimental EIM-1 con controles reforzados tras explicar la «boda virtual» de sus agentes, y Sam Altman pide mayor supervisión para la IA",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
+          "fuente": "Reuters",
+          "nota": "También en Bloomberg, NYT y The Guardian."
+        },
+        {
+          "titular": "Un tribunal de Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "fuente": "The Guardian",
+          "nota": "También en BBC."
+        },
+        {
+          "titular": "El Ministerio del Interior francés sufre dos ciberataques, uno atribuido a intereses extranjeros, en una semana de alertas cibernéticas también en Canadá y Australia",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
+          "fuente": "Le Monde",
+          "nota": "También en BBC (repunte de efectivo en Canadá) y El País (supermercados en Australia)."
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "Elon Musk detalla que Grok 4.8 usa un modelo «looped» de 1.8T ya en fase de RL (beta tras Navidad) y que entrenan uno de 3.6T al que le quedan unos 20 días",
+          "url": "https://x.com/elonmusk/status/2136222634945790377",
+          "fuente": "@elonmusk"
+        },
+        {
+          "titular": "OpenAI mejora la generación de audio en ChatGPT y Codex con efectos realistas, ambiente, música instrumental y voz estéreo sincronizable con vídeo",
+          "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+          "fuente": "@OpenAIDevs",
+          "nota": "Destacado en la lista por @minchoi."
+        },
+        {
+          "titular": "Aviso en X sobre el reseteo de límites x2 en suscripciones de Claude que caduca hoy a las 08:59 CET, con prompts para exprimirlo mejorando repos con agentes",
+          "url": "https://x.com/theo/status/2136193752117252340",
+          "fuente": "@theo",
+          "nota": "Hora de caducidad recordada por @JustMicrock."
+        },
+        {
+          "titular": "Demo 3D generada en un solo prompt y modelada íntegramente con código usando Opus 5.6 High y @blood_lang",
+          "url": "https://x.com/mormonnegro/status/2136215309275242669",
+          "fuente": "@mormonnegro"
+        },
+        {
+          "titular": "Demostración viral de generación 3D realista con WebGPU e IA destacada por @DotCSV como salto impensable hace seis meses",
+          "url": "https://x.com/ty_kra_lab/status/2136039371849498941",
+          "fuente": "@ty_kra_lab"
+        }
+      ]
+    }
+  ]
+}
