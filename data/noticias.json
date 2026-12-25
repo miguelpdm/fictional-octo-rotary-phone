@@ -2618,5 +2618,35 @@
     "porque": "Completa el marco técnico del mercado de capacidad donde REE actúa como operador del sistema, pero aplaza al menos seis semanas su activación al relevo de Gobierno.",
     "fuente": "El Español (Invertia)",
     "idioma": "ES"
+  },
+  {
+    "fecha": "2026-12-24",
+    "ticker": "EL.PA",
+    "tipo": "duro",
+    "titular": "Un tribunal de Ámsterdam prohíbe de inmediato la venta en Países Bajos de las gafas inteligentes de Meta y EssilorLuxottica por privacidad",
+    "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+    "porque": "Freno regulatorio directo al vector de crecimiento en smart glasses (>7 M de unidades vendidas el último año) y primer precedente judicial europeo con riesgo de réplica en otros países de la UE.",
+    "fuente": "The Guardian / AP",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-24",
+    "ticker": "NVDA",
+    "tipo": "duro",
+    "titular": "Trump anuncia que firmará la ley del Congreso (S. 6088) que endurece los controles de exportación de chips IA a China; Pekín amenaza con represalias",
+    "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+    "porque": "Revierte las dudas del 22-dic, cierra la puerta a un veto y consagra por ley mayores restricciones a China, trazabilidad obligatoria de chips y riesgo de contramedidas de Pekín.",
+    "fuente": "Reuters",
+    "idioma": "EN"
+  },
+  {
+    "fecha": "2026-12-24",
+    "ticker": "CHTR",
+    "tipo": "soft",
+    "titular": "Charter y Spectrum SportsNet demandan preventivamente a los LA Lakers por el contrato local de TV (~200 M$/año)",
+    "url": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
+    "porque": "Escala a litigio formal tras el litigation hold del 21-dic para blindar a la matriz Charter frente a reclamaciones al cerrar Spectrum SportsNet el 31-dic.",
+    "fuente": "Variety",
+    "idioma": "EN"
   }
 ]
