@@ -1,0 +1,136 @@
+{
+  "fecha": "2026-12-26",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
+          "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "La «vieja guardia» de Sánchez busca activar en enero una elección exprés del nuevo líder del PSOE",
+          "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
+          "fuente": "El Mundo"
+        },
+        {
+          "titular": "El edil del PSOE detenido por el caso Forestalia guardaba datos sobre obras públicas y copias de informes de la UCO",
+          "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+          "fuente": "ABC"
+        },
+        {
+          "titular": "El juez del caso Montoro se dispone a citar a los principales imputados tras resolverse la competencia",
+          "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+          "fuente": "elDiario.es"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Actualización: Rusia golpea Kiev minutos después de acabar la tregua navideña y deja sin agua a gran parte de la capital",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "fuente": "NYT",
+          "nota": "También en BBC."
+        },
+        {
+          "titular": "Finlandia señala que el objeto derribado en su espacio aéreo era «probablemente» un misil de crucero ruso, con respaldo de la UE y la OTAN",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "fuente": "NYT",
+          "nota": "También en Financial Times, Le Monde y La Vanguardia."
+        },
+        {
+          "titular": "EE. UU. restringe el tráfico aéreo sobre Miami por «operaciones especiales» mientras Trump dice que decidirá sobre Cuba «en las próximas semanas»",
+          "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+          "fuente": "El Mundo",
+          "nota": "Sobre el plazo de Cuba, también en La Vanguardia."
+        },
+        {
+          "titular": "Al menos 14 muertos en el incendio de una residencia de mayores en Brasil",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "China va camino de un récord de 300.000 millones de dólares en recaudación fiscal tras su ofensiva contra las grandes fortunas y planea subir el gasto en 2027",
+          "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda",
+          "fuente": "Financial Times",
+          "nota": "Sobre el aumento del gasto público para 2027, también en Reuters."
+        },
+        {
+          "titular": "Actualización: Pekín advierte de un «caos económico global» por la nueva ley estadounidense que endurece el veto a los chips de IA",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "fuente": "BBC",
+          "nota": "El NYT detalla además la red de espías y empresas pantalla usada por China para buscar chips en Taiwán."
+        },
+        {
+          "titular": "El crédito privado se dispara un 7,5 % en España a medida que más empresas se financian fuera de la banca",
+          "url": "https://www.elmundo.es/economia/empresas/2026/12/26/6b19523de4d4d8f3348b458e.html",
+          "fuente": "El Mundo"
+        },
+        {
+          "titular": "El 52 % de los españoles compra ya en Navidad con IA y el 41 % recurre a segunda mano mientras el 58 % llega justo a fin de mes",
+          "url": "https://www.elconfidencial.com/economia/2026-12-25/consumo-navidad-espana-ia-ahorro_4493774/",
+          "fuente": "El Confidencial"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "Amazon abre la puerta a asistentes de compra con IA pese a la amenaza para sus ingresos publicitarios",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+          "fuente": "Financial Times"
+        },
+        {
+          "titular": "Amazon sigue perdiendo terreno frente a Starlink en la carrera del internet por satélite",
+          "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
+          "fuente": "Financial Times"
+        },
+        {
+          "titular": "Actualización: Iberia e Ikea se suman a la oleada de ciberataques de este diciembre en España",
+          "url": "https://www.lavanguardia.com/vida/20261225/11717011/iberia-e-ikea-suman-oleda-ciberataques-espana.html",
+          "fuente": "La Vanguardia"
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "Lanzan t3os, una distro Linux basada en Ubuntu 26.04 pensada para agentes de IA con pantalla virtual por hilo",
+          "url": "https://x.com/theo/status/2136532744041607632",
+          "fuente": "@theo",
+          "nota": "Corre headless y sus creadores afirman más de un 70 % menos de errores que en macOS."
+        },
+        {
+          "titular": "Context.dev libera un navegador headless open source (MIT) de 26 MB sin Chromium, con motor JS propio y soporte para Playwright, Puppeteer y Selenium",
+          "url": "https://x.com/mynameisyahia/status/2136600291478798415",
+          "fuente": "@mynameisyahia"
+        },
+        {
+          "titular": "TRELLIS.2 Turbo acelera 4,5x el modelo abierto de imagen a 3D de Microsoft y genera modelos texturizados en unos 10 segundos",
+          "url": "https://x.com/j_h_h_3/status/2136244826853220837",
+          "fuente": "@j_h_h_3"
+        },
+        {
+          "titular": "Capy presenta Capy Docks para desplegar enjambres de agentes en hardware y red propios con Docker o scripts a medida",
+          "url": "https://x.com/capydotai/status/2136627922618429458",
+          "fuente": "@capydotai"
+        },
+        {
+          "titular": "Claude Code añade la skill /claude-api build-eval para montar scripts de evaluación automática de apps",
+          "url": "https://x.com/dani_avila7/status/2136547753933021234",
+          "fuente": "@dani_avila7"
+        }
+      ]
+    }
+  ]
+}
