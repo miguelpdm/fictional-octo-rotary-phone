@@ -1,0 +1,132 @@
+{
+  "fecha": "2026-12-27",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Actualización: Vox enfría las prisas del PP por cerrar un pacto de Gobierno y avisa de que «dar una fecha es imposible»",
+          "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+          "fuente": "El País"
+        },
+        {
+          "titular": "Vence el plazo de la ley de atención al cliente: fin a las llamadas comerciales spam y respuestas en menos de tres minutos",
+          "url": "https://www.eldiario.es/economia/llamadas-spam-respuestas-tres-minutos-vence-plazo-cumplir-ley-atencion-cliente_1_13758181.html",
+          "fuente": "elDiario.es"
+        },
+        {
+          "titular": "El Tribunal Constitucional desmonta en seis sentencias el blindaje parlamentario de Isabel Díaz Ayuso",
+          "url": "https://www.eldiario.es/madrid/constitucional-desmonta-seis-sentencias-blindaje-parlamentario-ayuso_1_13752970.html",
+          "fuente": "elDiario.es"
+        },
+        {
+          "titular": "Unos 6.000 menores migrantes esperan todavía en Ceuta y Canarias su traslado a la Península",
+          "url": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html",
+          "fuente": "La Vanguardia"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Un ataque aéreo israelí mata al máximo comandante militar de Hezbolá",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "fuente": "BBC"
+        },
+        {
+          "titular": "Actualización: decenas de heridos en choques con la policía durante una gran manifestación pro-Netanyahu contra el nuevo Gobierno israelí",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "fuente": "NYT",
+          "nota": "También en BBC y La Vanguardia."
+        },
+        {
+          "titular": "Actualización: Finlandia acusa a Rusia de una nueva violación de su espacio aéreo y trasciende que el misil abatido estaba a tres minutos de un polvorín que arma a Ucrania",
+          "url": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
+          "fuente": "El Mundo",
+          "nota": "También en BBC."
+        },
+        {
+          "titular": "Un ataque de los rebeldes hutíes en Riad deja al menos dos muertos en la capital saudí",
+          "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a",
+          "fuente": "WSJ"
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "Las acciones «value» de Wall Street baten a las de crecimiento por el mayor margen en décadas",
+          "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc",
+          "fuente": "FT"
+        },
+        {
+          "titular": "El nuevo presidente del BCE afronta un «bautismo de fuego» marcado por la deuda pública y la inflación",
+          "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46",
+          "fuente": "FT"
+        },
+        {
+          "titular": "El cierre de la planta de Colonia pone fin a un siglo de fabricación de coches de Ford en Alemania",
+          "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+          "fuente": "The Guardian"
+        },
+        {
+          "titular": "Revolut y Monzo concentran ya una cuarta parte de las reclamaciones por fraude bancario en Reino Unido",
+          "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b",
+          "fuente": "FT"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "«Olvídense de los humanoides para tareas rutinarias de fábrica», advierte el máximo responsable de robótica industrial japonés",
+          "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160",
+          "fuente": "FT"
+        },
+        {
+          "titular": "México acelera para levantar una industria propia de chips impulsada por el boom de la IA",
+          "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+          "fuente": "FT"
+        },
+        {
+          "titular": "La opinión pública occidental hacia la IA queda marcada por la desconfianza, según una nueva encuesta",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "Antigravity ya permite desplegar aplicaciones directamente desde agentes remotos alojados en Google Cloud",
+          "url": "https://x.com/_mohansolo/status/2136898716070227969",
+          "fuente": "@_mohansolo"
+        },
+        {
+          "titular": "Pieter Levels rehace fly.pieter.com 2.0 en unas 12 horas con GPT 6.3 Astra, gráficos fotorrealistas y física de vuelo realista",
+          "url": "https://x.com/levelsio/status/2136749025026326593",
+          "fuente": "@levelsio"
+        },
+        {
+          "titular": "Señalan que Nvidia prepara su salto a empresa de modelos frontera propios manteniendo la propiedad y el alquiler de sus chips más nuevos",
+          "url": "https://x.com/aleabitoreddit/status/2136689863915397573",
+          "fuente": "@aleabitoreddit"
+        },
+        {
+          "titular": "Flujo automatizado para convertir papers de investigación en vídeos explicativos largos (ejemplo de 24 minutos) a muy bajo coste",
+          "url": "https://x.com/XMihura/status/2136919835355599100",
+          "fuente": "@XMihura"
+        },
+        {
+          "titular": "Construyen con GPT 6.3 Astra una estación de esquí 3D a escala 1:1 en el navegador con C++/WebAssembly, WebGPU, LiDAR y OpenStreetMap",
+          "url": "https://x.com/MaxPfeifferAI/status/2136576180719698328",
+          "fuente": "@MaxPfeifferAI"
+        }
+      ]
+    }
+  ]
+}
