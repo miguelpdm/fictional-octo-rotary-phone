@@ -1,52 +1,52 @@
 {
-  "updatedAt": "2026-12-28T10:43:37.981784+00:00",
+  "updatedAt": "2026-12-28T17:41:08.187230+00:00",
   "indices": [
     {
       "name": "IBEX 35",
       "symbol": "^IBEX",
-      "price": 19502.2,
-      "change": -30.099999999998545,
-      "changePct": -0.1541037153842535,
+      "price": 19537.6,
+      "change": 5.299999999999272,
+      "changePct": 0.027134541247058833,
       "currency": "EUR"
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 7430.93,
-      "change": 112.86000000000058,
-      "changePct": 1.5422098996046851,
+      "price": 7405.49,
+      "change": 27.050000000000182,
+      "changePct": 0.36660865982511454,
       "currency": "USD"
     },
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "price": 25187.15,
-      "change": 441.1700000000019,
-      "changePct": 1.78279461957054,
+      "price": 25011.568,
+      "change": -17.391999999999825,
+      "changePct": -0.06948750567342721,
       "currency": "USD"
     },
     {
       "name": "DAX",
       "symbol": "^GDAXI",
-      "price": 26338.61,
-      "change": 398.6800000000003,
-      "changePct": 1.5369355275823808,
+      "price": 26454.58,
+      "change": 514.6500000000015,
+      "changePct": 1.9840068959322614,
       "currency": "EUR"
     },
     {
       "name": "Euro Stoxx 50",
       "symbol": "^STOXX50E",
-      "price": 6254.41,
-      "change": 12.909999999999854,
-      "changePct": 0.20684130417367386,
+      "price": 6290.64,
+      "change": 49.14000000000033,
+      "changePct": 0.7873107426099547,
       "currency": "EUR"
     },
     {
       "name": "VIX (miedo)",
       "symbol": "^VIX",
-      "price": 17.13,
-      "change": 2.3099999999999987,
-      "changePct": 15.587044534412946,
+      "price": 15.9,
+      "change": 1.08,
+      "changePct": 7.287449392712551,
       "currency": "USD"
     }
   ],
