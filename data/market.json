@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:18:18.721992+00:00",
+  "updatedAt": "2026-12-29T01:47:01.494065+00:00",
   "indices": [
     {
       "name": "IBEX 35",
@@ -44,9 +44,9 @@
     {
       "name": "VIX (miedo)",
       "symbol": "^VIX",
-      "price": 15.45,
-      "change": 0.629999999999999,
-      "changePct": 4.251012145748981,
+      "price": 15.43,
+      "change": 0.6099999999999994,
+      "changePct": 4.11605937921727,
       "currency": "USD"
     }
   ],
