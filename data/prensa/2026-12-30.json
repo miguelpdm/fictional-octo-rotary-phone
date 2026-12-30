@@ -1,0 +1,146 @@
+{
+  "fecha": "2026-12-30",
+  "secciones": [
+    {
+      "nombre": "España",
+      "items": [
+        {
+          "titular": "Actualización: Feijóo da 15 días a Vox para decidir si entra en el Gobierno; la investidura será el 12 y 13 de enero",
+          "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+          "fuente": "El Mundo",
+          "nota": "Fechas del debate, en La Vanguardia"
+        },
+        {
+          "titular": "Hacienda detecta otro ciberataque que se llevó más datos personales de contribuyentes",
+          "url": "https://www.lavanguardia.com/economia/20261229/11719019/agencia-tributaria-detecta-nuevo-ciberataque-sustrajo-mas-datos-personales.html",
+          "fuente": "La Vanguardia"
+        },
+        {
+          "titular": "Año récord de crímenes machistas tras una ruptura: el 56% de las asesinadas lo fueron a manos de ex parejas",
+          "url": "https://www.elmundo.es/espana/2026/12/30/6b2d1c14e9cf4a85558b4584.html",
+          "fuente": "El Mundo"
+        },
+        {
+          "titular": "Un informe de Hacienda constata que el tipo efectivo del IRPF está en máximos desde 2018",
+          "url": "https://www.abc.es/economia/informe-hacienda-constata-tipo-irpf-alto-2018-20261230011112-nt.html",
+          "fuente": "ABC"
+        }
+      ]
+    },
+    {
+      "nombre": "Internacional",
+      "items": [
+        {
+          "titular": "Actualización Cuba: EE. UU. se queda aislado en el Consejo de Seguridad de la ONU y Reino Unido se desmarca del ataque",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "fuente": "The Guardian",
+          "nota": "También Le Monde y BBC"
+        },
+        {
+          "titular": "Trump insinúa que Irán pudo armar a Cuba y a la vez habla de «muy buenas conversaciones» con La Habana",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "fuente": "BBC",
+          "nota": "Conversaciones, en FT"
+        },
+        {
+          "titular": "Decenas de cuentas de Polymarket apostaron por el ataque a Cuba horas antes de que ocurriera",
+          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+          "fuente": "The Guardian"
+        },
+        {
+          "titular": "China casi termina una nueva pista militar en una isla disputada del mar de China Meridional",
+          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
+      "nombre": "Economía y mercados",
+      "items": [
+        {
+          "titular": "El Gobierno y el Ibex presentan hoy la candidatura española a la gigafactoría europea de IA",
+          "url": "https://www.abc.es/economia/gobierno-ibex-lanzan-hoy-candidatura-gigafactoria-europea-20261230011054-nt.html",
+          "fuente": "ABC"
+        },
+        {
+          "titular": "Proveedores chinos de chips se disparan más de un 100% en su estreno en Hong Kong",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+          "fuente": "Bloomberg"
+        },
+        {
+          "titular": "Samsung, camino de su peor trimestre en bolsa en 26 años por las dudas sobre la IA",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+          "fuente": "Bloomberg",
+          "nota": "El aluminio cae a mínimos de 18 meses, también en Bloomberg"
+        },
+        {
+          "titular": "El oro retrocede mientras suben las rentabilidades del Tesoro por el riesgo de inflación",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+          "fuente": "Bloomberg"
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología e IA",
+      "items": [
+        {
+          "titular": "Google confirma que unos hackers le robaron en Navidad código ligado a sus últimos modelos Gemini",
+          "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+          "fuente": "El País",
+          "nota": "También BBC y The Guardian"
+        },
+        {
+          "titular": "Anthropic apaga una prueba antifraude después de que su IA escaneara escritorios de usuarios",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+          "fuente": "The Guardian"
+        },
+        {
+          "titular": "Un audio filtrado muestra al jefe de IA de Meta despreciando a los humanos en un retiro privado",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "fuente": "NYT"
+        },
+        {
+          "titular": "Una nueva herramienta de IA detecta inflamación cardíaca años antes de un infarto",
+          "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+          "fuente": "The Guardian"
+        }
+      ]
+    },
+    {
+      "nombre": "IA en X",
+      "items": [
+        {
+          "titular": "1X empieza a entregar sus humanoides NEO en hogares reales del Área de la Bahía",
+          "url": "https://x.com/minchoi/status/2138127551398654384",
+          "fuente": "@minchoi"
+        },
+        {
+          "titular": "Cloudflare lanza Kitesurf, un navegador sin estado pensado para agentes",
+          "url": "https://x.com/dani_avila7/status/2138100334417604956",
+          "fuente": "@dani_avila7"
+        },
+        {
+          "titular": "Broadcom financiaría hasta 15.700 M$ de las compras de chips de OpenAI por parte de Oracle",
+          "url": "https://x.com/benitoz/status/2138108219428065460",
+          "fuente": "@benitoz",
+          "nota": "Según The Information"
+        },
+        {
+          "titular": "Speridlabs presenta Mundus, modelo de mundo 3D open source que corre en una sola GPU de consumo",
+          "url": "https://x.com/speridlabs/status/2137957621554364627",
+          "fuente": "@speridlabs"
+        },
+        {
+          "titular": "Meta publica Astryx, sistema de diseño open source para que personas y agentes creen webs",
+          "url": "https://x.com/Fluyeporlaweb/status/2138021489542562093",
+          "fuente": "@Fluyeporlaweb"
+        },
+        {
+          "titular": "Un repo anónimo en Lean dice demostrar partes del programa de Langlands y la hipótesis de Riemann (sin verificar)",
+          "url": "https://x.com/javilop/status/2138017439061283022",
+          "fuente": "@javilop"
+        }
+      ]
+    }
+  ]
+}
