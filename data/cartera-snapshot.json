@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:55:15.044941+00:00",
+  "updatedAt": "2026-12-31T02:52:39.412800+00:00",
   "source": "yahoo-finance-chart",
   "delayNote": "Snapshot de Yahoo vía GitHub Actions (~30 min). Las cotizaciones en vivo de la página usan TradingView (~15 min).",
   "quotes": {
@@ -3213,7 +3213,7 @@
       "timezone": "Europe/Madrid",
       "dayHigh": 10.355,
       "dayLow": 10.19,
-      "volume": 1447845,
+      "volume": 1416299,
       "fiftyTwoWeekHigh": 11.73,
       "fiftyTwoWeekLow": 8.432,
       "regularMarketTime": 1798648697,
@@ -3640,7 +3640,7 @@
       "timezone": "Europe/Madrid",
       "dayHigh": 4.595,
       "dayLow": 4.53,
-      "volume": 152101,
+      "volume": 148657,
       "fiftyTwoWeekHigh": 5.81,
       "fiftyTwoWeekLow": 2.68,
       "regularMarketTime": 1798648525,
@@ -3851,7 +3851,7 @@
       "timezone": "Europe/Madrid",
       "dayHigh": 32.0,
       "dayLow": 31.25,
-      "volume": 109139,
+      "volume": 106920,
       "fiftyTwoWeekHigh": 42.25,
       "fiftyTwoWeekLow": 23.85,
       "regularMarketTime": 1798648525,
@@ -4461,7 +4461,7 @@
       "timezone": "Europe/Madrid",
       "dayHigh": 17.02,
       "dayLow": 16.93,
-      "volume": 725109,
+      "volume": 723773,
       "fiftyTwoWeekHigh": 17.15,
       "fiftyTwoWeekLow": 14.15,
       "regularMarketTime": 1798648678,
@@ -7935,19 +7935,19 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 50865.23,
+      "price": 51006.89,
       "previousClose": 48171.2109375,
-      "change": 2694.019062500003,
-      "changePct": 5.592591529399941,
+      "change": 2835.6790624999994,
+      "changePct": 5.886667591103671,
       "currency": "USD",
       "exchange": "CCC",
       "timezone": "UTC",
       "dayHigh": 51566.57,
       "dayLow": 49927.26,
-      "volume": 27085086720,
+      "volume": 27523817472,
       "fiftyTwoWeekHigh": 97860.6,
       "fiftyTwoWeekLow": 40863.93,
-      "regularMarketTime": 1798682110,
+      "regularMarketTime": 1798685554,
       "spark": [
         {
           "t": 1798664400,
@@ -8186,8 +8186,56 @@
           "v": 50863.46875
         },
         {
-          "t": 1798682110,
-          "v": 50865.23046875
+          "t": 1798682100,
+          "v": 50811.05859375
+        },
+        {
+          "t": 1798682400,
+          "v": 50680.30859375
+        },
+        {
+          "t": 1798682700,
+          "v": 50785.8515625
+        },
+        {
+          "t": 1798683000,
+          "v": 50833.75
+        },
+        {
+          "t": 1798683300,
+          "v": 50848.87109375
+        },
+        {
+          "t": 1798683600,
+          "v": 50868.28125
+        },
+        {
+          "t": 1798683900,
+          "v": 50949.75
+        },
+        {
+          "t": 1798684200,
+          "v": 50841.26953125
+        },
+        {
+          "t": 1798684500,
+          "v": 50857.80859375
+        },
+        {
+          "t": 1798684800,
+          "v": 50860.8203125
+        },
+        {
+          "t": 1798685100,
+          "v": 50914.578125
+        },
+        {
+          "t": 1798685400,
+          "v": 50993.12109375
+        },
+        {
+          "t": 1798685554,
+          "v": 51006.890625
         }
       ],
       "source": "yahoo-chart"
