@@ -1,0 +1,174 @@
+{
+ "fecha": "2026-12-31",
+ "secciones": [
+  {
+   "nombre": "España",
+   "items": [
+    {
+     "titular": "Prisión para el joven detenido en Barcelona por el ciberataque a la DGT, que según la investigación usó la IA maliciosa Artex",
+     "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html",
+     "fuente": "La Vanguardia",
+     "nota": "También en El Mundo; la Federación Española de Fútbol también ha sufrido un ciberataque (ABC)"
+    },
+    {
+     "titular": "Ceuta cinco meses después del colapso de la frontera: miles de migrantes escondidos y el comercio hundido",
+     "url": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html",
+     "fuente": "El Mundo",
+     "nota": "Cronología en El País"
+    },
+    {
+     "titular": "Feijóo acelera la negociación con Vox en plenas fiestas e intenta sumar algún partido más",
+     "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+     "fuente": "elDiario.es",
+     "nota": "El País: el discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno"
+    },
+    {
+     "titular": "Actualización: Gobierno e Ibex negocian sumar a Portugal a la candidatura a la gigafactoría europea de IA; Italia prepara una oferta de última hora",
+     "url": "https://www.abc.es/economia/gobierno-ibex-sacan-madrid-gigafactoria-ia-vuelven-20261231005138-nt.html",
+     "fuente": "ABC",
+     "nota": "Lo de Italia (Domyn), en Bloomberg"
+    }
+   ]
+  },
+  {
+   "nombre": "Internacional",
+   "items": [
+    {
+     "titular": "Actualización Cuba: Díaz-Canel dice que no se arrodillará y EE. UU. pide a sus ciudadanos que se planteen salir de la isla",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+     "fuente": "The Guardian",
+     "nota": "También en BBC, El País y La Vanguardia"
+    },
+    {
+     "titular": "Trump sopesa una nueva ronda de grandes ataques contra Irán; el petróleo sube",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+     "fuente": "NYT",
+     "nota": "Reacción del crudo en FT"
+    },
+    {
+     "titular": "Actualización Ucrania: entra en vigor una segunda tregua de 48 horas y Kiev y Moscú canjean 350 presos cada uno",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+     "fuente": "BBC",
+     "nota": "Canje, en La Vanguardia"
+    },
+    {
+     "titular": "Trump firma la ley que prohíbe los coches chinos en el mercado de EE. UU.",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+     "fuente": "BBC"
+    },
+    {
+     "titular": "El espionaje chino usó a un abogado de WilmerHale para captar a diplomáticos de EE. UU.; el bufete lo despidió",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+     "fuente": "NYT",
+     "nota": "También en FT"
+    },
+    {
+     "titular": "2026 cierra con calentamiento récord mientras El Niño causa estragos y se diluye la lucha climática",
+     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html",
+     "fuente": "El País",
+     "nota": "También en The Guardian y Le Monde"
+    }
+   ]
+  },
+  {
+   "nombre": "Economía y mercados",
+   "items": [
+    {
+     "titular": "El cobre se dispara tras los nuevos aranceles de EE. UU. a la importación del metal",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+     "fuente": "Bloomberg",
+     "nota": "También en FT"
+    },
+    {
+     "titular": "El oro va camino de su peor año desde 2013 y el bono a 10 años de EE. UU. cierra el año en máximos de 25 años",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+     "fuente": "Bloomberg"
+    },
+    {
+     "titular": "Bitcoin, en modo crisis tras perder la mitad de su valor este año",
+     "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5",
+     "fuente": "WSJ"
+    },
+    {
+     "titular": "Los hedge funds sufren con el desplome de la IA y vuelven los bajistas activistas",
+     "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066",
+     "fuente": "FT"
+    },
+    {
+     "titular": "La japonesa SMFG tomará el control del indio Yes Bank por 5.700 millones de dólares",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+     "fuente": "Bloomberg",
+     "nota": "También en WSJ"
+    }
+   ]
+  },
+  {
+   "nombre": "Tecnología e IA",
+   "items": [
+    {
+     "titular": "EE. UU. (NSA) pide acelerar el abandono del cifrado antiguo después de que la IA haya encontrado fallos",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+     "fuente": "NYT",
+     "nota": "También en WSJ, FT y Bloomberg"
+    },
+    {
+     "titular": "Actualización: el jefe de IA de Meta pide perdón por llamar «estúpidos» a los humanos en el audio filtrado",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+     "fuente": "BBC",
+     "nota": "También en WSJ, Guardian y Bloomberg"
+    },
+    {
+     "titular": "Actualización: Anthropic retira el código de rastreo oculto tras las quejas de los usuarios",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+     "fuente": "Bloomberg"
+    },
+    {
+     "titular": "Musk dice que SpaceX ha recuperado el acceso a Anthropic tras la disputa",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+     "fuente": "Bloomberg"
+    },
+    {
+     "titular": "Snap pagará hasta 500 millones de dólares para cerrar las demandas de los estados por daños a menores",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+     "fuente": "BBC"
+    }
+   ]
+  },
+  {
+   "nombre": "IA en X",
+   "items": [
+    {
+     "titular": "Alibaba lanza Qwen-Image-3.5, que edita imágenes manteniendo caras, logos y texto tras más de 100 ediciones",
+     "url": "https://x.com/minchoi/status/2138337477870166194",
+     "fuente": "@minchoi"
+    },
+    {
+     "titular": "NVIDIA SceneAnything: agentes que convierten un vídeo en una escena 3D editable en Blender",
+     "url": "https://x.com/minchoi/status/2138362985210925415",
+     "fuente": "@minchoi"
+    },
+    {
+     "titular": "Meta publica Stem Fission, modelo local que separa canciones en 4 pistas (la versión pequeña pide 4 GB de VRAM)",
+     "url": "https://x.com/Fluyeporlaweb/status/2138333042452378035",
+     "fuente": "@Fluyeporlaweb"
+    },
+    {
+     "titular": "T3 Code vuelve a estar aprobada en la App Store tras el lío por mencionar Claude",
+     "url": "https://x.com/theo/status/2138411181249593784",
+     "fuente": "@theo"
+    },
+    {
+     "titular": "Skill de Claude Code que revisa webs, APIs o servidores MCP contra las nuevas pautas poscuánticas de la NSA",
+     "url": "https://x.com/dani_avila7/status/2138471742473445866",
+     "fuente": "@dani_avila7",
+     "nota": "Contexto del aviso en @DotCSV"
+    },
+    {
+     "titular": "Hilo con 7 noticias de robótica e IA física, con las pruebas de robots de Xiaomi en fábrica",
+     "url": "https://x.com/liderarmente/status/2138308727967232060",
+     "fuente": "@liderarmente"
+    }
+   ]
+  }
+ ]
+}
