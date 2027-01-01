@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:19:28.911133+00:00",
+  "updatedAt": "2027-01-01T02:06:24.220689+00:00",
   "indices": [
     {
       "name": "IBEX 35",
@@ -39,7 +39,7 @@
       "price": 6300.81,
       "change": 3.930000000000291,
       "changePct": 0.062411861112174456,
-      "currency": null
+      "currency": "EUR"
     },
     {
       "name": "VIX (miedo)",
